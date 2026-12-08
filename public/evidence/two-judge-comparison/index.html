@@ -17,33 +17,55 @@
     <h1>Comparison of two comparative judgment judges on the same essays</h1>
   </header>
   <main>
-    <article class="markdown-body"><p>Source record: <code>docs/reference/ref-hule-research-comparison-of-two-comparative-judgment-judges-on-the-same.md</code> at HuleEdu revision <code>dedf02ffaf9bc551f9d1cfb44a17748bb1e37bb5</code>.</p>
-<p><span id="purpose-and-runs"></span></p>
-<h2>Purpose and runs</h2>
-<p>This record reports the comparison of two comparative judgment (CJ) judges on the same ELLIPSE training pairs.</p>
-<p>The two judges are the hosted GPT-5.4 training run and Gemma 4 31B QAT Q4_0.</p>
-<p>The source labels the hosted side <code>Hosted (GPT-5.4)</code> and the Gemma side <code>Gemma</code> in its comparison columns.</p>
-<p>The hosted run judged all 4,500 unordered pairs in the local plan, each in the plan&#39;s first-named order.</p>
-<p>The hosted run has 4,500 judgments, one order per pair.</p>
-<p>Gemma judged each pair in both orders, for 9,000 judgments.</p>
-<p>The human order is <code>Overall</code>; pairs with equal human scores are left out of the agreement figures.</p>
+    <article class="markdown-body"><p>Source record: <code>docs/reference/ref-hule-research-comparison-of-two-comparative-judgment-judges-on-the-same.md</code> at HuleEdu revision <code>d708cb786ad893c4250606450ece49dad22caaac</code>.</p>
+<p>Two comparative judgment (CJ) judges judged the same 4,500 pairs of ELLIPSE training essays, drawn from 282 essays: a hosted GPT-5.4 run and Gemma 4 31B QAT Q4_0. The hosted run judged each pair once, in the plan&#39;s first-named order, giving 4,500 judgments. Gemma judged each pair in both orders, giving 9,000 judgments. Agreement is measured against the human order, the essays&#39; ELLIPSE overall scores; the 3,304 pairs with a human winner are counted and pairs with equal human scores are left out.</p>
 <p><span id="agreement-with-the-human-order"></span></p>
 <h2>Agreement with the human order</h2>
-<p>The side-by-side source table labels its columns <code>Hosted (GPT-5.4)</code>, <code>Gemma, all 9,000 judgments</code> and <code>Gemma, hosted orientation (one order)</code>.</p>
-<p>On the 3,304 pairs with a human winner, agreement with the human order was 77.69 % (2,567 of 3,304) for Hosted (GPT-5.4) and 76.06 % (2,513 of 3,304) for Gemma in the hosted orientation.</p>
-<p>The 95 % Wilson interval was 76.24 to 79.08 for Hosted (GPT-5.4) and 74.57 to 77.48 for Gemma in the hosted orientation.</p>
-<p>For Gemma over all 9,000 judgments, agreement with the human order was 75.79 % (5,008 of 6,608), with a 95 % Wilson interval of 74.74 to 76.80.</p>
-<p>By human score gap, Hosted (GPT-5.4) agreement was 68.50 % (1,231 of 1,797) for a gap of 0.5 up to 1, 83.92 % (830 of 989) for a gap of 1 up to 1.5 and 97.68 % (506 of 518) for a gap of 1.5 or more.</p>
-<p>By the same human score gaps, Gemma in the hosted orientation agreed in 67.00 % (1,204 of 1,797), 82.20 % (813 of 989) and 95.75 % (496 of 518) of the cases.</p>
-<p>By the same human score gaps, Gemma over all judgments agreed in 66.61 % (2,394 of 3,594), 82.10 % (1,624 of 1,978) and 95.56 % (990 of 1,036) of the cases.</p>
-<p><span id="paired-comparison"></span></p>
-<h2>Paired comparison</h2>
-<p>The paired comparison uses the hosted order and Gemma&#39;s hosted-orientation judgment of the same pair, restricted to pairs with a human winner.</p>
+<p><strong>Table 1</strong><br><em>Agreement with the human order, by judge and human score gap</em></p>
 <table>
 <thead>
 <tr>
-<th>Outcome or test</th>
-<th align="right">Pairs or p value</th>
+<th>Pairs</th>
+<th align="right">Hosted GPT-5.4</th>
+<th align="right">Gemma, same order as hosted</th>
+<th align="right">Gemma, both orders</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>All pairs with a human winner</td>
+<td align="right">77.69 % (2,567 of 3,304) [76.24, 79.08]</td>
+<td align="right">76.06 % (2,513 of 3,304) [74.57, 77.48]</td>
+<td align="right">75.79 % (5,008 of 6,608) [74.74, 76.80]</td>
+</tr>
+<tr>
+<td>Score gap 0.5 to under 1</td>
+<td align="right">68.50 % (1,231 of 1,797)</td>
+<td align="right">67.00 % (1,204 of 1,797)</td>
+<td align="right">66.61 % (2,394 of 3,594)</td>
+</tr>
+<tr>
+<td>Score gap 1 to under 1.5</td>
+<td align="right">83.92 % (830 of 989)</td>
+<td align="right">82.20 % (813 of 989)</td>
+<td align="right">82.10 % (1,624 of 1,978)</td>
+</tr>
+<tr>
+<td>Score gap 1.5 or more</td>
+<td align="right">97.68 % (506 of 518)</td>
+<td align="right">95.75 % (496 of 518)</td>
+<td align="right">95.56 % (990 of 1,036)</td>
+</tr>
+</tbody></table>
+<p><em>Note.</em> Square brackets give 95 % Wilson intervals.</p>
+<p><span id="the-two-judges-on-the-same-pairs"></span></p>
+<h2>The two judges on the same pairs</h2>
+<p>The paired comparison takes the hosted judgment and Gemma&#39;s judgment of the same pair in the same order, on the pairs with a human winner.</p>
+<p><strong>Table 2</strong><br><em>Paired outcomes on the 3,304 pairs with a human winner</em></p>
+<table>
+<thead>
+<tr>
+<th>Outcome</th>
+<th align="right">Pairs</th>
 </tr>
 </thead>
 <tbody><tr>
@@ -62,39 +84,111 @@
 <td>Both wrong</td>
 <td align="right">378</td>
 </tr>
+</tbody></table>
+<p>The hosted judge was right on 54 more pairs, 1.63 percentage points; an exact two-sided binomial test of 413 against 359 gives p = 0.0564. The two judges named the same winner on 3,328 of the 4,500 pairs, and on 2,532 of the 3,304 with a human winner.</p>
+<p><span id="scores-and-rankings"></span></p>
+<h2>Scores and rankings</h2>
+<p>Table 3 compares the calibrated CJ score with the human grades of the 282 essays.</p>
+<p><strong>Table 3</strong><br><em>Calibrated CJ score against human grades, 282 essays</em></p>
+<table>
+<thead>
 <tr>
-<td>Exact two-sided p (binomial 413 against 359, p = 0.5)</td>
-<td align="right">0.0564</td>
+<th>Measure</th>
+<th align="right">Hosted GPT-5.4</th>
+<th align="right">Gemma, both orders</th>
+<th align="right">Gemma, same order as hosted</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Quadratic weighted kappa, cross-fitted</td>
+<td align="right">0.7274</td>
+<td align="right">0.6649</td>
+<td align="right">0.6481</td>
+</tr>
+<tr>
+<td>MAE</td>
+<td align="right">0.3121</td>
+<td align="right">0.3404</td>
+<td align="right">0.3528</td>
+</tr>
+<tr>
+<td>RMSE</td>
+<td align="right">0.4315</td>
+<td align="right">0.4632</td>
+<td align="right">0.4736</td>
+</tr>
+<tr>
+<td>Exact agreement</td>
+<td align="right">0.4362</td>
+<td align="right">0.4043</td>
+<td align="right">0.3830</td>
+</tr>
+<tr>
+<td>Adjacent agreement</td>
+<td align="right">0.9397</td>
+<td align="right">0.9184</td>
+<td align="right">0.9184</td>
+</tr>
+<tr>
+<td>Errors of one grade or more</td>
+<td align="right">17</td>
+<td align="right">23</td>
+<td align="right">23</td>
+</tr>
+<tr>
+<td>Spearman rank correlation</td>
+<td align="right">0.7682</td>
+<td align="right">0.6936</td>
+<td align="right">0.6762</td>
+</tr>
+<tr>
+<td>Kendall tau-b</td>
+<td align="right">0.6177</td>
+<td align="right">0.5527</td>
+<td align="right">0.5371</td>
+</tr>
+<tr>
+<td>Score-band movement</td>
+<td align="right">43.43</td>
+<td align="right">48.00</td>
+<td align="right">49.46</td>
+</tr>
+<tr>
+<td>Quadratic weighted kappa, in sample</td>
+<td align="right">0.7505</td>
+<td align="right">0.6882</td>
+<td align="right">0.6659</td>
+</tr>
+<tr>
+<td>Strongly connected components in the winner-to-loser graph</td>
+<td align="right">9</td>
+<td align="right">3</td>
+<td align="right">11</td>
+</tr>
+<tr>
+<td>Essays that won every judgment</td>
+<td align="right">0</td>
+<td align="right">1</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td>Essays that lost every judgment</td>
+<td align="right">1</td>
+<td align="right">1</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td>First-named essay won</td>
+<td align="right">55.31 % (2,489 of 4,500)</td>
+<td align="right">49.59 % (4,463 of 9,000)</td>
+<td align="right">49.04 % (2,207 of 4,500)</td>
 </tr>
 </tbody></table>
-<p>The difference of 54 pairs, 1.63 percentage points, is not significant at the 0.05 level in this test.</p>
-<p>The two judges named the same winner on 3,328 of 4,500 pairs, and on 2,532 of the 3,304 pairs with a human winner.</p>
-<p><span id="score-and-ranking-results"></span></p>
-<h2>Score and ranking results</h2>
-<p>For the calibrated CJ score against human grades on the 282 training essays, cross-fitted quadratic weighted kappa was 0.7274 for Hosted (GPT-5.4), 0.6649 for Gemma over all judgments and 0.6481 for Gemma in the hosted orientation.</p>
-<p>The MAE and RMSE of that score were 0.3121 and 0.4315 for Hosted (GPT-5.4), 0.3404 and 0.4632 for Gemma over all judgments, and 0.3528 and 0.4736 for Gemma in the hosted orientation.</p>
-<p>Exact and adjacent agreement of that score were 0.4362 and 0.9397 for Hosted (GPT-5.4), 0.4043 and 0.9184 for Gemma over all judgments, and 0.3830 and 0.9184 for Gemma in the hosted orientation.</p>
-<p>There were 17 errors of one grade or more for Hosted (GPT-5.4), 23 for Gemma over all judgments and 23 for Gemma in the hosted orientation.</p>
-<p>Spearman rank correlation was 0.7682 for Hosted (GPT-5.4), 0.6936 for Gemma over all judgments and 0.6762 for Gemma in the hosted orientation.</p>
-<p>Kendall tau-b was 0.6177 for Hosted (GPT-5.4), 0.5527 for Gemma over all judgments and 0.5371 for Gemma in the hosted orientation.</p>
-<p>Score-band movement was 43.43 for Hosted (GPT-5.4), 48.00 for Gemma over all judgments and 49.46 for Gemma in the hosted orientation.</p>
-<p>Quadratic weighted kappa of the post-run diagnostics projection, in sample, was 0.7505 for Hosted (GPT-5.4), 0.6882 for Gemma over all judgments and 0.6659 for Gemma in the hosted orientation.</p>
-<p>The winner-to-loser graph had 9 strongly connected components for Hosted (GPT-5.4), with component sizes beginning 254, 15, 5, 3, 1, 1; 3 for Gemma over all judgments, with sizes 280, 1, 1; and 11 for Gemma in the hosted orientation, with component sizes beginning 272, 1, 1, 1, 1, 1.</p>
-<p>For Hosted (GPT-5.4), 0 essays won every judgment and 1 essay lost every judgment; for Gemma over all judgments, the counts were 1 and 1; for Gemma in the hosted orientation, they were 2 and 1.</p>
-<p>The first-named essay won 55.31 % (2,489 of 4,500) of Hosted (GPT-5.4) judgments, 49.59 % (4,463 of 9,000) of all Gemma judgments and 49.04 % (2,207 of 4,500) of Gemma judgments in the hosted orientation.</p>
-<p>The hosted column reproduces figures of the earlier hosted comparison: 77.69 %, 0.7274, MAE 0.3121, tau 0.6177 and 17 errors; the hosted test figure reproduces 0.7537.</p>
-<p>Refitting the journal rows reproduces the recorded Gemma ranks in both the all-judgments and one-order views, and Gemma and hosted ranks correlate at Spearman 0.8306 over all judgments.</p>
-<p>Quadratic weighted kappa is 0.0625 below the hosted 0.7274 over all judgments and 0.0793 below it in the one-order view.</p>
-<p>Against Gemma&#39;s own earlier training pairs, not recomputed in this source, the same judge scored agreement of 82.46 % over all judgments and 82.31 % in the first order, and kappa of 0.6970 and 0.6916; on the hosted pairs the corresponding figures are 75.79 %, 76.06 %, 0.6649 and 0.6481.</p>
-<p>No pair was judged by only one run.</p>
-<p>Gap-mix standardisation changes nothing because the two runs have the same pairs; the decisive-pair gap mix is 54.4 %, 29.9 % and 15.7 %.</p>
-<p>The source also reports agreement by list position.</p>
-<p><span id="limits"></span></p>
-<h2>Limits</h2>
-<p>No significance test of the quadratic weighted kappa difference was run.</p>
-<p>No test of difference between list positions was run.</p>
-<p>Position and essay identity were not separated by a per-essay control.</p>
-<p>The source states that win share per position is not a measure of position bias on its own because win share depends on essay quality and the plan was not balanced for that.</p>
+<p>Gemma&#39;s cross-fitted kappa is 0.0625 below the hosted judge&#39;s over both orders and 0.0793 below it in the same order. The two judges&#39; essay ranks correlate at Spearman 0.8306.</p>
+<p>The hosted column reproduces the figures of the earlier hosted comparison.</p>
+<p><span id="gemma-on-these-pairs-and-on-its-own-earlier-pairs"></span></p>
+<h2>Gemma on these pairs and on its own earlier pairs</h2>
+<p>On its own earlier training pairs, Gemma agreed with the human order in 82.46 % of judgments over both orders and 82.31 % in the first order, with kappa 0.6970 and 0.6916. On the hosted pairs the same figures are 75.79 %, 76.06 %, 0.6649 and 0.6481. The earlier figures are not recomputed here.</p>
 </article>
   </main>
   <footer class="page-footer">

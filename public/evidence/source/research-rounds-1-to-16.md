@@ -1,4 +1,4 @@
-Source record: `docs/reference/ref-hule-research-what-research-rounds-1-to-16-tested-and-found-scale-linking.md` at HuleEdu revision `dedf02ffaf9bc551f9d1cfb44a17748bb1e37bb5`.
+Source record: `docs/reference/ref-hule-research-what-research-rounds-1-to-16-tested-and-found-scale-linking.md` at HuleEdu revision `d579c729bebdc584218123336571fb6d729acb6f`.
 
 ## What the rounds were for
 
@@ -61,8 +61,6 @@ A scout run on 5 December 2026, before the rounds reported above, tested whether
 
 The top ELLIPSE reference is at 1.58 on the fitted scale. PERSUADE levels 4, 5 and 6 are at 1.24, 5.45 and 7.86; the 2.5th percentile of level 6 over 4,000 bootstrap replicates is 6.40. Write & Improve B2, C1, C1+ and C2 are at −0.77, 3.94, 5.07 and 6.41; the 2.5th percentile of C2 is 5.05. Both corpora keep their native order.
 
-Two limits apply. Of the 12 PERSUADE 6 essays, 5 beat every reference they met, as did 2 of the 12 Write & Improve C2 essays, so those two level means are shrunk lower values, not measurements; the result does not depend on them. The positions are where Gemma places the fitted level means; they are not human grade equivalents.
-
 ## Alpha scorer misses
 
 The current research recipes miss 40 of 147 placed essays: 16 of 65 in English 1 and 24 of 82 in English 2. All 40 misses are one grade step; there is no error of two or more steps.
@@ -101,16 +99,3 @@ The proposal is not commissioned: the report is a research proposal, not authori
 ## Why the earlier hybrid scorer was retired
 
 The earlier hybrid scorer was retired because it is harder to combine with CJ. It also fuses in one model what is better kept separate for late-fusion experiments, including the experiments that led to the alpha scorers. Parts that should not depend on each other are kept decoupled.
-
-## Limits
-
-- The assessment uses stored numerical data and judgment outcomes, not essay text.
-- Corrections that use the known panel grade are retrospective diagnostics, not candidate inference rules.
-- These stages are not independent votes: CJ outcomes lead to CJ positions, and input features lead to text scores.
-- Margins to the English 1 cut and to the English 2 posterior-median decision are different objects.
-- A global recalibration cannot explain these opposite signs; an observed fold is also confounded with text, prompt/printing and panel composition.
-- Every interval covers zero; resampling cannot undo repeated inspection or repair an alignment dependency.
-- It is not independent judge-family evidence and has no new blinded teacher marks.
-- Held comparison signal is not causal teacher-grade signal; all scorer comparisons reuse held families.
-- No essay-content diagnosis, changed judge, activated model, or claim of improved prospective accuracy follows.
-- The Round 16 pilot is not to be contracted for a positive MAE result.

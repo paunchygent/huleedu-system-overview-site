@@ -15,11 +15,3 @@ English 3 appears in the source for reference. The intake target below concerns 
 ## Intake target
 
 The target is about 100 graded exemplars per course, with 90-130 per course as the stated range, from about ten national exams.
-
-## Limits
-
-The source defines its scope as exam metadata: no essay text and no student names.
-
-The printed page is the source of truth. Capture is incomplete in places: some booklet pages, per-text assessment comments, and individual exemplar texts are not yet captured.
-
-Some repository anchor texts were corrected when they were prepared. The transcription method for faithful text capture is designed and not yet trialled.

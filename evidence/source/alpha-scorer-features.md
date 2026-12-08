@@ -35,7 +35,3 @@ This record lists the 27 features in their stored order and gives each a plain o
 | 25 | `mean_contextual_diversity_percent` | For alphabetic word tokens found in the SUBTLEX-US table, the mean, over occurrences, of the percentage of the 8,388 corpus films in which the word occurs. |
 | 26 | `contextual_diversity_coverage` | The share of alphabetic word tokens found in the SUBTLEX-US contextual-diversity table. |
 | 27 | `mattr_50` | The mean type-token ratio over every consecutive 50-token window. |
-
-## Limits
-
-This record makes no claim about which features matter or how well they work.

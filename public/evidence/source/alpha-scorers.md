@@ -37,8 +37,4 @@ Table 1 reports the agreement between scorer grades and panel grades across all 
 
 The English 1 column is the v001 result. No English 2 figure in Table 1 differs from v001.
 
-## Limits
-
 Across both courses, the evaluated essays are panel exemplars from national exam assignments, each with a recorded grade on the F–A scale. Because these are selected exemplars rather than a random sample of students, the results characterize agreement for these exemplars and assignments rather than estimating agreement in a wider student population.
-
-The source files do not record who assigned the panel grades or by what procedure.

@@ -17,7 +17,7 @@
     <h1>What research rounds 1 to 16 tested and found</h1>
   </header>
   <main>
-    <article class="markdown-body"><p>Source record: <code>docs/reference/ref-hule-research-what-research-rounds-1-to-16-tested-and-found-scale-linking.md</code> at HuleEdu revision <code>dedf02ffaf9bc551f9d1cfb44a17748bb1e37bb5</code>.</p>
+    <article class="markdown-body"><p>Source record: <code>docs/reference/ref-hule-research-what-research-rounds-1-to-16-tested-and-found-scale-linking.md</code> at HuleEdu revision <code>d579c729bebdc584218123336571fb6d729acb6f</code>.</p>
 <p><span id="what-the-rounds-were-for"></span></p>
 <h2>What the rounds were for</h2>
 <p>Rounds 1 to 16 examined whether comparative judgment (CJ) scale linking, donor corpora, text representations and fusion rules could improve English 1 and English 2 essay grade prediction beyond the scorers trained and judged within each course. The early work ranked 27 candidates and answered five questions from the probe results; the later work reproduced and froze the alpha scorers, tested further linked and native recipes on the same held essays, diagnosed the remaining alpha misses and prepared a rated-panel proposal. The fixed held set was 65 English 1 and 82 English 2 essays in the scale-linking rounds. This document reports the archive findings only.</p>
@@ -207,7 +207,6 @@
 <h2>Placement of upper PERSUADE and Write &amp; Improve essays</h2>
 <p>A scout run on 5 December 2026, before the rounds reported above, tested whether the model judge places upper PERSUADE and Write &amp; Improve essays above the top ELLIPSE reference. It took 12 essays per level, 84 in all, and the judge decided 1,176 pairs once each, with 5 ties.</p>
 <p>The top ELLIPSE reference is at 1.58 on the fitted scale. PERSUADE levels 4, 5 and 6 are at 1.24, 5.45 and 7.86; the 2.5th percentile of level 6 over 4,000 bootstrap replicates is 6.40. Write &amp; Improve B2, C1, C1+ and C2 are at −0.77, 3.94, 5.07 and 6.41; the 2.5th percentile of C2 is 5.05. Both corpora keep their native order.</p>
-<p>Two limits apply. Of the 12 PERSUADE 6 essays, 5 beat every reference they met, as did 2 of the 12 Write &amp; Improve C2 essays, so those two level means are shrunk lower values, not measurements; the result does not depend on them. The positions are where Gemma places the fitted level means; they are not human grade equivalents.</p>
 <p><span id="alpha-scorer-misses"></span></p>
 <h2>Alpha scorer misses</h2>
 <p>The current research recipes miss 40 of 147 placed essays: 16 of 65 in English 1 and 24 of 82 in English 2. All 40 misses are one grade step; there is no error of two or more steps.</p>
@@ -258,20 +257,6 @@
 <p><span id="why-the-earlier-hybrid-scorer-was-retired"></span></p>
 <h2>Why the earlier hybrid scorer was retired</h2>
 <p>The earlier hybrid scorer was retired because it is harder to combine with CJ. It also fuses in one model what is better kept separate for late-fusion experiments, including the experiments that led to the alpha scorers. Parts that should not depend on each other are kept decoupled.</p>
-<p><span id="limits"></span></p>
-<h2>Limits</h2>
-<ul>
-<li>The assessment uses stored numerical data and judgment outcomes, not essay text.</li>
-<li>Corrections that use the known panel grade are retrospective diagnostics, not candidate inference rules.</li>
-<li>These stages are not independent votes: CJ outcomes lead to CJ positions, and input features lead to text scores.</li>
-<li>Margins to the English 1 cut and to the English 2 posterior-median decision are different objects.</li>
-<li>A global recalibration cannot explain these opposite signs; an observed fold is also confounded with text, prompt/printing and panel composition.</li>
-<li>Every interval covers zero; resampling cannot undo repeated inspection or repair an alignment dependency.</li>
-<li>It is not independent judge-family evidence and has no new blinded teacher marks.</li>
-<li>Held comparison signal is not causal teacher-grade signal; all scorer comparisons reuse held families.</li>
-<li>No essay-content diagnosis, changed judge, activated model, or claim of improved prospective accuracy follows.</li>
-<li>The Round 16 pilot is not to be contracted for a positive MAE result.</li>
-</ul>
 </article>
   </main>
   <footer class="page-footer">
