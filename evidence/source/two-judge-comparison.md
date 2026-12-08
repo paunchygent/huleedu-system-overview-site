@@ -2,7 +2,7 @@ Source record: `docs/reference/ref-hule-research-comparison-of-two-comparative-j
 
 ## Purpose and runs
 
-This reference records the already-run comparison of two comparative judgment (CJ) judges on the same ELLIPSE training pairs.
+This record reports the comparison of two comparative judgment (CJ) judges on the same ELLIPSE training pairs.
 
 The two judges are the hosted GPT-5.4 training run and Gemma 4 31B QAT Q4_0.
 
