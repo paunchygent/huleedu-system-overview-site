@@ -12,6 +12,11 @@ reference_kind: research
 summary: Production-scorer instrument benchmark with current full-test agreement, absolute-error, and gross-error evidence plus an explicitly bounded Choi et al. comparison.
 ---
 
+This page is a dated record of the scorers trained on ELLIPSE alone. Where it
+calls a scorer the production scorer or the operational benchmark, it describes
+the state when the record was written, not the present. The scorers of the
+present research are reported in [Alpha scorers for English 1 and English 2](/evidence/alpha-scorers/).
+
 ## Research Purpose And Boundary
 
 This reference is the single governed human-readable authority for the official

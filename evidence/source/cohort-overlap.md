@@ -14,6 +14,9 @@ a language-model representation of the complete essay. Both use the same
 The ELLIPSE training labels have a median of 3.000. The two scorers produce
 similar distributions on the ELLIPSE training and test material.
 
+The test partition here has 2,259 essays: of the 2,567 official ELLIPSE test
+essays, 308 are left out, 138 on excluded prompts, 120 too short and 50 too long.
+
 | Scorer and partition | n | Median | Mean | 25th percentile | 75th percentile | Values at 4.0 or above |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | ELLIPSE training labels | 3,481 | 3.000 | 3.137 | 2.500 | 3.500 | 18.4% |

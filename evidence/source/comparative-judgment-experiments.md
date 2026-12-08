@@ -57,6 +57,8 @@ September 13, 2026, and the corresponding ELLIPSE CJ experiment synthesis.
 The uncertainty estimate uses 2,000 bootstrap resamples, with a complete prompt
 group as the resampling unit.
 
-[Scorer evaluation](/evidence/current-essay-scorers/) reports agreement with
-human essay scores. [RankNet acquisition and performance](/evidence/ellipse-cj-ranknet-probe/)
+[The official ELLIPSE test benchmark](/evidence/official-test-benchmark/) reports
+agreement with human essay scores. [RankNet acquisition and performance](/evidence/ellipse-cj-ranknet-probe/)
 reports the existing pair pool and the effect of different pair budgets.
+The [comparison of two judges on the same essays](/evidence/two-judge-comparison/)
+is reported separately.
