@@ -52,7 +52,7 @@ been verified and closed; this page covers only the comparison above.
 
 ## Sources
 
-Retained record: `TASK-HULE-23-10-06`, parser-stabilized experiment closeout of
+Retained record: the parser-stabilized experiment closeout of
 September 13, 2026, and the corresponding ELLIPSE CJ experiment synthesis.
 The uncertainty estimate uses 2,000 bootstrap resamples, with a complete prompt
 group as the resampling unit.

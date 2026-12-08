@@ -45,6 +45,12 @@ median of 3.000.
 | English 7 VT2017 | 24 | 4.264 | +1.264 | 4.335 | +1.335 | 66.7% | 75.0% |
 | English 7 VT2018 | 7 | 4.147 | +1.147 | 4.124 | +1.124 | 85.7% | 57.1% |
 
+*Note.* English 5, 6 and 7 are the earlier names of the courses now called
+English 1, 2 and 3. Each cohort is labelled with the course name in use when
+its essays were written. When the courses were renamed, the course content was
+lightly revised; the grading criteria for written proficiency did not change in
+a way that alters what each grade step requires.
+
 Both scorers produce the same course order from English 1 and English 5 through
 the two English 6 cohorts to English 7 VT2017. English 7 VT2018 contains only
 seven essays and has a slightly lower median than English 7 VT2017.
