@@ -12,6 +12,11 @@ reference_kind: research
 summary: Production-scorer instrument benchmark with current full-test agreement, absolute-error, and gross-error evidence plus an explicitly bounded Choi et al. comparison.
 ---
 
+This page is a dated record of the scorers trained on ELLIPSE alone. Where it
+calls a scorer the production scorer or the operational benchmark, it describes
+the state when the record was written, not the present. The scorers of the
+present research are reported in [Alpha scorers for English 1 and English 2](/evidence/alpha-scorers/).
+
 ## Research Purpose And Boundary
 
 This reference is the single governed human-readable authority for the official
@@ -127,8 +132,7 @@ The current scorer inputs are bound as follows:
 - `embeddings.primary.v1`: Story 50 5,470-train/2,567-test manifest SHA-256
   `2a2dee313ab2feb64648e3cea189f0ac82f316fa1cf6d3d3fc3a5451ca1f6f76`
   and predictions SHA-256
-  `6ca022cdf4b8f6c7b00abda7b7d877a3b2a0d094f9a32a29d211495397c50cbe`;
-  selector authority is `TASK-HULE-REP-0054`.
+  `6ca022cdf4b8f6c7b00abda7b7d877a3b2a0d094f9a32a29d211495397c50cbe`.
 - `handcrafted.current.v1`: 30-scalar Story 50 package, prediction-manifest
   SHA-256
   `e541264e5e35afa609d62a8a255b519978a976bfe4c0cea598d3949d33525e27`,

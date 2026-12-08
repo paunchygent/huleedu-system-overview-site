@@ -1,4 +1,4 @@
-Account reviewed **September 14, 2026**. This page describes the data handling
+Account reviewed **December 8, 2026**. This page describes the data handling
 used by the experiments reported in the research overview.
 
 ## Essay Sources and Identity
@@ -8,7 +8,7 @@ research material contains de-identified classroom essays and assessment
 examples. Private records connecting student identities to essay identifiers
 are stored separately from the texts used in the research pipeline.
 
-The [identity-separation record](/evidence/student-identity-separation/#retained-contract)
+The [identity-separation record](/evidence/student-identity-separation/#the-separation)
 describes that boundary. Identity mappings are excluded from model requests.
 
 ## Local Processing
@@ -22,6 +22,10 @@ Open-weight language models can also run on Hemma. In that case, the same
 prepared judging request is processed locally, and the essay text remains on
 the server.
 
+The judge whose comparisons feed the scorers runs on the research server at
+present. Judging only on the server is intended once the service has real
+users, and an opt-in by the teacher is being considered; neither is decided.
+
 ## Requests to External Providers
 
 Earlier experiments sent ELLIPSE essay pairs to GPT-5.4 through the OpenAI API.
@@ -30,11 +34,10 @@ essays with anchor essays. Provider-hosted correction experiments used
 ELLIPSE essays only. The September 2026 Gemma experiments used public ELLIPSE
 comparisons through OpenRouter and its DeepInfra FP8 provider profile.
 
-A [comparative-judgment request](/evidence/comparative-judgment-request-shape/#prompt-sections-cj-assessment-service)
-contains the judging instructions, writing prompt, and two essays under
-anonymous identifiers. A correction request contains an ELLIPSE essay and
-instructions for the correction task. The research pipeline records the
-request, model, provider, and result.
+A comparative-judgment request contains the judging instructions, writing
+prompt, and two essays under anonymous identifiers. A correction request
+contains an ELLIPSE essay and instructions for the correction task. The
+research pipeline records the request, model, provider, and result.
 
 These requests use provider APIs. Their data policies differ from those of
 consumer chat products. Sending text through an API still transfers it to the
@@ -51,6 +54,6 @@ also apply.
 
 This account retains the data-processing description from the maintained
 HuleEdu system overview. Experiment dates and outcomes appear on the
-[scorer evaluation](/evidence/current-essay-scorers/),
+[benchmark](/evidence/official-test-benchmark/),
 [judge experiment](/evidence/comparative-judgment-experiments/), and
 [acquisition](/evidence/ellipse-cj-ranknet-probe/) pages.

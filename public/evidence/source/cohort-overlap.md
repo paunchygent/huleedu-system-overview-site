@@ -14,6 +14,9 @@ a language-model representation of the complete essay. Both use the same
 The ELLIPSE training labels have a median of 3.000. The two scorers produce
 similar distributions on the ELLIPSE training and test material.
 
+The test partition here has 2,259 essays: of the 2,567 official ELLIPSE test
+essays, 308 are left out, 138 on excluded prompts, 120 too short and 50 too long.
+
 | Scorer and partition | n | Median | Mean | 25th percentile | 75th percentile | Values at 4.0 or above |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | ELLIPSE training labels | 3,481 | 3.000 | 3.137 | 2.500 | 3.500 | 18.4% |
@@ -41,6 +44,12 @@ median of 3.000.
 | English 6 VT2023, assignment B | 62 | 4.125 | +1.125 | 4.141 | +1.141 | 54.8% | 59.7% |
 | English 7 VT2017 | 24 | 4.264 | +1.264 | 4.335 | +1.335 | 66.7% | 75.0% |
 | English 7 VT2018 | 7 | 4.147 | +1.147 | 4.124 | +1.124 | 85.7% | 57.1% |
+
+*Note.* English 5, 6 and 7 are the earlier names of the courses now called
+English 1, 2 and 3. Each cohort is labelled with the course name in use when
+its essays were written. When the courses were renamed, the course content was
+lightly revised; the grading criteria for written proficiency did not change in
+a way that alters what each grade step requires.
 
 Both scorers produce the same course order from English 1 and English 5 through
 the two English 6 cohorts to English 7 VT2017. English 7 VT2018 contains only

@@ -13,7 +13,7 @@ The research pool contains 50,000 unique unordered essay pairs across 5,470 ELLI
 
 ## Performance by Pair Count
 
-The following comparison uses the same 5,468 essays, evaluation folds, and grade mapping at every pair count. Embeddings and whitebox form the baseline. Two series add either linear or nonlinear RankNet. These are results on held-out training folds; the [official test evaluation](/evidence/current-essay-scorers/#official-train-test-evaluation) uses a separate set of 2,567 essays.
+The following comparison uses the same 5,468 essays, evaluation folds, and grade mapping at every pair count. Embeddings and whitebox form the baseline. Two series add either linear or nonlinear RankNet. These are results on held-out training folds; the [official test evaluation](/evidence/official-test-benchmark/) uses a separate set of 2,567 essays.
 
 ![Weighted kappa and severe errors across 0, 12,500, 25,000, 37,500, and 50,000 unique pairs for linear and nonlinear RankNet fusion.](/evidence/ranknet/performance-by-pairs-20260914.svg)
 
@@ -43,4 +43,4 @@ The same early analysis reconstructed human scores less closely with RankNet: we
 
 [Acquisition data (CSV)](/evidence/ranknet/acquisition-timeline-20260914.csv) · [Performance data (CSV)](/evidence/ranknet/performance-by-pairs-20260914.csv)
 
-Retained records: `TASK-HULE-23-05-01` (first acquisition), `TASK-HULE-23-09-03` (additional acquisition and matched budget evaluation), and `TASK-HULE-23-06-01` (first-acquisition analysis). Figure dates identify this publication; experiment dates appear above. The [judge experiments](/evidence/comparative-judgment-experiments/) report changes to Gemma's input separately.
+Figure dates identify this publication; experiment dates appear above. The [judge experiments](/evidence/comparative-judgment-experiments/) report changes to Gemma's input separately.
