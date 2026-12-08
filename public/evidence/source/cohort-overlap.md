@@ -68,38 +68,6 @@ provide more relevant coverage for earlier Swedish course levels and perhaps
 Year 9 than for English 6 and English 7. The present data cannot test the Year
 9 part of that hypothesis because no Year 9 national-test essays are included.
 
-## Anchor comparisons
-
-The anchor essays are official assessment exemplars, separate from the
-classroom cohorts. English 1 VT2026 has no anchor comparison in this analysis.
-The English 6 VT2023 anchor set is the same for assignments A and B.
-
-| Anchor set | Essays | Transparent median | Difference from ELLIPSE | Hybrid median | Difference from ELLIPSE |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| English 5 VT2017 | 12 | 3.378 | +0.378 | 3.624 | +0.624 |
-| English 6 VT2023 | 10 | 3.862 | +0.862 | 4.096 | +1.096 |
-| English 6 VT2026 | 9 | 3.685 | +0.685 | 3.904 | +0.904 |
-| English 7 VT2017 | 12 | 4.214 | +1.214 | 4.259 | +1.259 |
-| English 7 VT2018 | 9 | 4.094 | +1.094 | 4.625 | +1.625 |
-
-For the four course years that include both classroom essays and anchors, the
-two medians are similar. The English 6 VT2026 anchor set contains nine essays
-and has no independent classroom cohort in this comparison.
-
-## English 6 VT2026 data exclusion
-
-The classroom results exclude English 6 VT2026 because 59 of its 60 records
-duplicate records in English 6 VT2023 assignment B. Fifty-seven of those pairs
-remain identical after text normalization. Including both registrations as
-independent cohorts would count the same essays twice. English 6 VT2023
-assignment B provides the classroom results for that essay population. The
-English 6 VT2026 anchor essays remain in the anchor comparison.
-
-Across the included and registered classroom records, 281 scored rows
-correspond to 224 distinct essay texts. Any pooled calculation over all 281
-rows would count the duplicated essays twice, so this page reports cohorts
-separately and excludes the duplicated English 6 VT2026 classroom series.
-
 ## Distribution figures
 
 Each figure shows the ELLIPSE training labels, the scorer results for ELLIPSE,
