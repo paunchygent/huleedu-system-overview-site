@@ -8,29 +8,41 @@ Gemma compared the same 504 pairs from 396 essays across 18 writing prompts.
 The panel covers human scores from 2.0 to 4.0 and deliberately balances score
 regions. It does not represent their natural frequency in the corpus.
 
-| Arm | Text shown to Gemma | Agreement with the higher human score |
-| --- | --- | ---: |
-| Full baseline | Original essay text with the full judging instructions | 76.69% |
-| Parser-stabilized | Text prepared for grammatical analysis, with the same judging instructions | 75.96% |
+This experiment is a robustness check with minimal repairs. Both essays in
+each pair were given the text prepared for grammatical analysis; that
+preparation makes small repairs. A word whose case alone changed is counted as
+changed.
 
-Parser-stabilized text is the exact text stream supplied to the grammatical
-parser after the accepted preparation procedure. That procedure applies
-eligible LanguageTool repairs and validated lexical repairs. Both essays in
-each pair receive the treatment. The experiment tests whether changing the
-text in this way changes the model judge's choices.
+| What changed | Count |
+| --- | ---: |
+| Words changed of all words | 2,895 of 177,457 (1.6 %) |
+| Words changed per essay, median | 5 |
+| Words changed per essay, 90th percentile | 17 |
+| Words changed per essay, maximum | 50 |
+| Essays with at least one change | 358 of 396 |
+| Capital letter at the start of a sentence | 849 |
+| `i` to `I` | 587 |
+| Spelling from the learner dictionary | 544 |
+| Contraction spelling | 395 |
+| Other spelling and confused words | 236 |
+| Grammar rules | 275 |
 
 Each arm contains three repetitions in both A/B orders: 3,024 judgments per
 arm. All planned observations were usable. The model was Gemma 4 31B through
 OpenRouter's DeepInfra FP8 provider profile.
 
+| Arm | Text shown to Gemma | Agreement with the higher human score |
+| --- | --- | ---: |
+| Full baseline | Original essay text with the full judging instructions | 76.69% |
+| Parser-stabilized | Text prepared for grammatical analysis, with the same judging instructions | 75.96% |
+
 ## Difference and Uncertainty
 
-The parser-stabilized arm was 0.73 percentage points lower than the baseline.
-A bootstrap that resampled complete writing-prompt groups gave a 95% interval
-from **−2.15 to +0.63 percentage points**. The interval includes zero.
-
-There were 334 changed outcomes: 156 gains and 178 losses relative to the
-baseline. Results across adjacent score regions were mixed:
+| Measure | Result |
+| --- | ---: |
+| Parser-stabilized minus full baseline | −0.73 percentage points |
+| Bootstrap 95% interval | −2.15 to +0.63 percentage points |
+| Changed outcomes relative to the baseline | 334 (156 gains, 178 losses) |
 
 | Human-score comparison | Full baseline | Parser-stabilized |
 | --- | ---: | ---: |
@@ -39,9 +51,8 @@ baseline. Results across adjacent score regions were mixed:
 | 3.0 versus 3.5 | 72.78% | 71.48% |
 | 3.5 versus 4.0 | 60.93% | 59.81% |
 
-The observed difference does not establish an improvement from this text
-treatment. These results concern the model judge; they do not measure a
-change in the final essay scorer.
+The judge's agreement with the human order differed by −0.73 percentage
+points, with a 95% interval from −2.15 to +0.63 percentage points.
 
 ## Experiment Scope
 

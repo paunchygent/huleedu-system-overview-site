@@ -25,6 +25,65 @@ examine the judgments used to train RankNet.</p>
 <p>Gemma compared the same 504 pairs from 396 essays across 18 writing prompts.
 The panel covers human scores from 2.0 to 4.0 and deliberately balances score
 regions. It does not represent their natural frequency in the corpus.</p>
+<p>This experiment is a robustness check with minimal repairs. Both essays in
+each pair were given the text prepared for grammatical analysis; that
+preparation makes small repairs. A word whose case alone changed is counted as
+changed.</p>
+<table>
+<thead>
+<tr>
+<th>What changed</th>
+<th align="right">Count</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Words changed of all words</td>
+<td align="right">2,895 of 177,457 (1.6 %)</td>
+</tr>
+<tr>
+<td>Words changed per essay, median</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td>Words changed per essay, 90th percentile</td>
+<td align="right">17</td>
+</tr>
+<tr>
+<td>Words changed per essay, maximum</td>
+<td align="right">50</td>
+</tr>
+<tr>
+<td>Essays with at least one change</td>
+<td align="right">358 of 396</td>
+</tr>
+<tr>
+<td>Capital letter at the start of a sentence</td>
+<td align="right">849</td>
+</tr>
+<tr>
+<td><code>i</code> to <code>I</code></td>
+<td align="right">587</td>
+</tr>
+<tr>
+<td>Spelling from the learner dictionary</td>
+<td align="right">544</td>
+</tr>
+<tr>
+<td>Contraction spelling</td>
+<td align="right">395</td>
+</tr>
+<tr>
+<td>Other spelling and confused words</td>
+<td align="right">236</td>
+</tr>
+<tr>
+<td>Grammar rules</td>
+<td align="right">275</td>
+</tr>
+</tbody></table>
+<p>Each arm contains three repetitions in both A/B orders: 3,024 judgments per
+arm. All planned observations were usable. The model was Gemma 4 31B through
+OpenRouter&#39;s DeepInfra FP8 provider profile.</p>
 <table>
 <thead>
 <tr>
@@ -44,21 +103,28 @@ regions. It does not represent their natural frequency in the corpus.</p>
 <td align="right">75.96%</td>
 </tr>
 </tbody></table>
-<p>Parser-stabilized text is the exact text stream supplied to the grammatical
-parser after the accepted preparation procedure. That procedure applies
-eligible LanguageTool repairs and validated lexical repairs. Both essays in
-each pair receive the treatment. The experiment tests whether changing the
-text in this way changes the model judge&#39;s choices.</p>
-<p>Each arm contains three repetitions in both A/B orders: 3,024 judgments per
-arm. All planned observations were usable. The model was Gemma 4 31B through
-OpenRouter&#39;s DeepInfra FP8 provider profile.</p>
 <p><span id="difference-and-uncertainty"></span></p>
 <h2>Difference and Uncertainty</h2>
-<p>The parser-stabilized arm was 0.73 percentage points lower than the baseline.
-A bootstrap that resampled complete writing-prompt groups gave a 95% interval
-from <strong>−2.15 to +0.63 percentage points</strong>. The interval includes zero.</p>
-<p>There were 334 changed outcomes: 156 gains and 178 losses relative to the
-baseline. Results across adjacent score regions were mixed:</p>
+<table>
+<thead>
+<tr>
+<th>Measure</th>
+<th align="right">Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Parser-stabilized minus full baseline</td>
+<td align="right">−0.73 percentage points</td>
+</tr>
+<tr>
+<td>Bootstrap 95% interval</td>
+<td align="right">−2.15 to +0.63 percentage points</td>
+</tr>
+<tr>
+<td>Changed outcomes relative to the baseline</td>
+<td align="right">334 (156 gains, 178 losses)</td>
+</tr>
+</tbody></table>
 <table>
 <thead>
 <tr>
@@ -88,9 +154,8 @@ baseline. Results across adjacent score regions were mixed:</p>
 <td align="right">59.81%</td>
 </tr>
 </tbody></table>
-<p>The observed difference does not establish an improvement from this text
-treatment. These results concern the model judge; they do not measure a
-change in the final essay scorer.</p>
+<p>The judge&#39;s agreement with the human order differed by −0.73 percentage
+points, with a 95% interval from −2.15 to +0.63 percentage points.</p>
 <p><span id="experiment-scope"></span></p>
 <h2>Experiment Scope</h2>
 <p>This page reports the completed comparison between <code>full-baseline</code> and
