@@ -17,7 +17,7 @@
     <h1>Research Data Handling</h1>
   </header>
   <main>
-    <article class="markdown-body"><p>Account reviewed <strong>September 14, 2026</strong>. This page describes the data handling
+    <article class="markdown-body"><p>Account reviewed <strong>December 8, 2026</strong>. This page describes the data handling
 used by the experiments reported in the research overview.</p>
 <p><span id="essay-sources-and-identity"></span></p>
 <h2>Essay Sources and Identity</h2>
@@ -25,7 +25,7 @@ used by the experiments reported in the research overview.</p>
 research material contains de-identified classroom essays and assessment
 examples. Private records connecting student identities to essay identifiers
 are stored separately from the texts used in the research pipeline.</p>
-<p>The <a href="/evidence/student-identity-separation/#retained-contract">identity-separation record</a>
+<p>The <a href="/evidence/student-identity-separation/#the-separation">identity-separation record</a>
 describes that boundary. Identity mappings are excluded from model requests.</p>
 <p><span id="local-processing"></span></p>
 <h2>Local Processing</h2>
@@ -36,6 +36,9 @@ step does not send the essay to a chat service.</p>
 <p>Open-weight language models can also run on Hemma. In that case, the same
 prepared judging request is processed locally, and the essay text remains on
 the server.</p>
+<p>The judge whose comparisons feed the scorers runs on the research server at
+present. Judging only on the server is intended once the service has real
+users, and an opt-in by the teacher is being considered; neither is decided.</p>
 <p><span id="requests-to-external-providers"></span></p>
 <h2>Requests to External Providers</h2>
 <p>Earlier experiments sent ELLIPSE essay pairs to GPT-5.4 through the OpenAI API.
@@ -43,11 +46,10 @@ Other experiments used the same model and API to compare de-identified Swedish
 essays with anchor essays. Provider-hosted correction experiments used
 ELLIPSE essays only. The September 2026 Gemma experiments used public ELLIPSE
 comparisons through OpenRouter and its DeepInfra FP8 provider profile.</p>
-<p>A <a href="/evidence/comparative-judgment-request-shape/#prompt-sections-cj-assessment-service">comparative-judgment request</a>
-contains the judging instructions, writing prompt, and two essays under
-anonymous identifiers. A correction request contains an ELLIPSE essay and
-instructions for the correction task. The research pipeline records the
-request, model, provider, and result.</p>
+<p>A comparative-judgment request contains the judging instructions, writing
+prompt, and two essays under anonymous identifiers. A correction request
+contains an ELLIPSE essay and instructions for the correction task. The
+research pipeline records the request, model, provider, and result.</p>
 <p>These requests use provider APIs. Their data policies differ from those of
 consumer chat products. Sending text through an API still transfers it to the
 provider; it does not keep the text local.</p>
@@ -61,7 +63,7 @@ When OpenRouter routes a request to another provider, that provider&#39;s terms
 also apply.</p>
 <p>This account retains the data-processing description from the maintained
 HuleEdu system overview. Experiment dates and outcomes appear on the
-<a href="/evidence/current-essay-scorers/">scorer evaluation</a>,
+<a href="/evidence/official-test-benchmark/">benchmark</a>,
 <a href="/evidence/comparative-judgment-experiments/">judge experiment</a>, and
 <a href="/evidence/ellipse-cj-ranknet-probe/">acquisition</a> pages.</p>
 </article>

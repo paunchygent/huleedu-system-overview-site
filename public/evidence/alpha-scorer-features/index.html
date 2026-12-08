@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The 27 linguistic features of the English 1 alpha scorer | HuleEdu</title>
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="/evidence/evidence.css">
+  <link rel="canonical" href="https://research.hule.education/evidence/alpha-scorer-features/">
+</head>
+<body>
+  <header class="page-header">
+    <nav class="page-nav" aria-label="Research navigation">
+      <a href="/huleedu-system-overview/"><span aria-hidden="true">←</span> System overview</a>
+      <a href="/code/">Research code <span aria-hidden="true">→</span></a>
+    </nav>
+    <h1>The 27 linguistic features of the English 1 alpha scorer</h1>
+  </header>
+  <main>
+    <article class="markdown-body"><p>Source record: <code>docs/reference/ref-hule-research-the-27-linguistic-features-of-the-english-1-alpha-scorer.md</code> at HuleEdu revision <code>b06d9051c8d2535af3b888a2b25be96e98bae8f0</code>.</p>
+<p>The <a href="/evidence/alpha-scorers/">English 1 alpha scorer (v001)</a> uses 27 prompt-independent linguistic features as one of its three sources; a ridge regression on these features, trained on 5,443 ELLIPSE essays, gives the feature score. The English 2 alpha scorer uses no linguistic features.</p>
+<p>This record lists the 27 features in their stored order and gives each a plain one-line description. It defines the scorer input only; it does not evaluate the features.</p>
+<p><span id="the-features"></span></p>
+<h2>The features</h2>
+<table>
+<thead>
+<tr>
+<th align="right">#</th>
+<th>Feature</th>
+<th>Plain description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right">1</td>
+<td><code>grammar_errors_per_100_words</code></td>
+<td>Grammar errors in the final automated count of writing errors, per 100 words.</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td><code>non_core_spelling_issues_per_100_words</code></td>
+<td>Spelling corrections proposed by the LanguageTool writing checker and applied in the analyzed text, per 100 words.</td>
+</tr>
+<tr>
+<td align="right">3</td>
+<td><code>core_l2_spelling_issues_per_100_words</code></td>
+<td>Applied spelling corrections from the second-language spelling dictionary, per 100 words, where an ordinary English spellchecker did not give the same single best correction.</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td><code>punctuation_errors_per_100_words</code></td>
+<td>Punctuation errors in the final automated count of writing errors, per 100 words.</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td><code>smog</code></td>
+<td>A readability score estimating the years of education a reader needs to understand the parsed essay text.</td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td><code>coleman_liau</code></td>
+<td>A readability index estimating a school-grade level from sentence and word length in the parsed essay text.</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><code>ari</code></td>
+<td>A readability index estimating a school-grade level from characters per word and words per sentence.</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><code>avg_sentence_length</code></td>
+<td>The mean number of words per sentence.</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><code>ttr</code></td>
+<td>The type-token ratio: distinct lowercased word forms divided by all words.</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><code>word_count</code></td>
+<td>The number of word tokens, excluding spaces and punctuation.</td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><code>avg_word_length</code></td>
+<td>The mean number of characters per word.</td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><code>parse_tree_depth</code></td>
+<td>The average, across sentences, of each sentence&#39;s maximum dependency depth.</td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><code>passive_ratio</code></td>
+<td>Passive auxiliary constructions divided by verbs.</td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><code>dep_distance</code></td>
+<td>The average distance in tokens between a dependent token and its head.</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><code>sent_similarity_variance</code></td>
+<td>The variance of pairwise cosine similarities between the essay&#39;s sentence embeddings.</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><code>procedural_or_event_head_complex_np_density_log1p</code></td>
+<td>The logarithm of one plus the count, per 100 words, of complex noun phrases whose head nouns name processes or events. A noun phrase is complex when its head has a prepositional or adjectival modifier, a compound element, a participial or finite relative clause, or a nominal complement.</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><code>tier3_rst_gum_primary_tree_same_unit_internal_rate</code></td>
+<td>In the essay&#39;s Rhetorical Structure Theory tree, the share of internal nodes marked same-unit, a structural link between parts of one textual unit.</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><code>tier3_rst_gum_primary_tree_satellite_relation_rate</code></td>
+<td>In the essay&#39;s Rhetorical Structure Theory tree, the share of non-same-unit internal nodes whose relation has a satellite. The satellite is the less central part of a nucleus-satellite relation.</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><code>dependent_clauses_per_t_unit</code></td>
+<td>Finite dependent clauses attached to a T-unit in the dependency parse, divided by the number of T-units.</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><code>clauses_per_t_unit</code></td>
+<td>T-units plus those attached finite dependent clauses, divided by the number of T-units.</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><code>words_per_t_unit</code></td>
+<td>Alphabetic words divided by the number of T-units.</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><code>p_lex_lambda</code></td>
+<td>A P_Lex score: the Poisson rate that best fits the counts of non-proper-noun words outside the 1,000 most frequent word forms in wordfreq, counted in complete, consecutive, non-overlapping ten-word segments.</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><code>advanced_guiraud</code></td>
+<td>Distinct non-proper-noun word forms outside the 1,000 most frequent word forms in wordfreq, divided by the square root of the number of alphabetic word tokens.</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><code>mean_log_contextual_diversity</code></td>
+<td>The mean of log10(one plus the number of corpus films containing the word) over alphabetic word tokens found in SUBTLEX-US, counted per occurrence.</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><code>mean_contextual_diversity_percent</code></td>
+<td>For alphabetic word tokens found in the SUBTLEX-US table, the mean, over occurrences, of the percentage of the 8,388 corpus films in which the word occurs.</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><code>contextual_diversity_coverage</code></td>
+<td>The share of alphabetic word tokens found in the SUBTLEX-US contextual-diversity table.</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><code>mattr_50</code></td>
+<td>The mean type-token ratio over every consecutive 50-token window.</td>
+</tr>
+</tbody></table>
+<p><span id="limits"></span></p>
+<h2>Limits</h2>
+<p>This record makes no claim about which features matter or how well they work.</p>
+</article>
+  </main>
+  <footer class="page-footer">
+    <p class="source-line"><a href="/evidence/source/alpha-scorer-features.md">Markdown source</a><span aria-hidden="true"> · </span>Source revision <code>b06d9051c8d2</code></p>
+  </footer>
+</body>
+</html>
