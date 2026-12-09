@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="A vertical essay scale holds grey course essays with accent-coloured outside essays slotted among them.">
-<desc>A vertical essay scale holds grey course essays with accent-coloured outside essays slotted among them.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="A grade-banded course scale holds gray course essays with accent-colored outside essays slotted among them.">
+<desc>A grade-banded course scale holds gray course essays with accent-colored outside essays slotted among them.</desc>
 <defs>
   <marker id="arrow-grey" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
     <path d="M0,0 L8,4 L0,8 z" fill="#5a5a5a"/>
@@ -9,30 +9,36 @@
   </marker>
 </defs>
 <rect x="0" y="0" width="640" height="220" fill="#ffffff"/>
-<line x1="320" y1="38" x2="320" y2="172" stroke="#5a5a5a" stroke-width="2.4" stroke-linecap="round"/>
-<line x1="311" y1="38.0" x2="329" y2="38.0" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
-<line x1="311" y1="71.5" x2="329" y2="71.5" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
-<line x1="311" y1="105.0" x2="329" y2="105.0" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
-<line x1="311" y1="138.5" x2="329" y2="138.5" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
-<line x1="311" y1="172.0" x2="329" y2="172.0" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
-<line x1="320" y1="48" x2="300" y2="48" stroke="#8a8a8a" stroke-width="1.6" stroke-linecap="round"/>
-<line x1="320" y1="78" x2="340" y2="78" stroke="#8a8a8a" stroke-width="1.6" stroke-linecap="round"/>
-<line x1="320" y1="124" x2="300" y2="124" stroke="#8a8a8a" stroke-width="1.6" stroke-linecap="round"/>
-<line x1="320" y1="156" x2="340" y2="156" stroke="#8a8a8a" stroke-width="1.6" stroke-linecap="round"/>
-<line x1="320" y1="63" x2="340" y2="63" stroke="#1f6f8b" stroke-width="1.6" stroke-linecap="round"/>
-<line x1="320" y1="98" x2="300" y2="98" stroke="#1f6f8b" stroke-width="1.6" stroke-linecap="round"/>
-<line x1="320" y1="140" x2="340" y2="140" stroke="#1f6f8b" stroke-width="1.6" stroke-linecap="round"/>
-<circle cx="300" cy="48" r="6.5" fill="#3f3f3f"/>
-<circle cx="340" cy="78" r="6.5" fill="#3f3f3f"/>
-<circle cx="300" cy="124" r="6.5" fill="#3f3f3f"/>
-<circle cx="340" cy="156" r="6.5" fill="#3f3f3f"/>
-<circle cx="340" cy="63" r="6.5" fill="#1f6f8b"/>
-<circle cx="300" cy="98" r="6.5" fill="#1f6f8b"/>
-<circle cx="340" cy="140" r="6.5" fill="#1f6f8b"/>
-<text x="272" y="50" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3f3f3f">higher</text>
-<text x="272" y="168" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3f3f3f">lower</text>
-<circle cx="220" cy="198" r="5.5" fill="#3f3f3f"/>
-<text x="236" y="203" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3f3f3f">course essays</text>
-<circle cx="370" cy="198" r="5.5" fill="#1f6f8b"/>
-<text x="386" y="203" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3f3f3f">outside essays</text>
+<rect x="301" y="25" width="38" height="24.17" rx="0" fill="#f2f2f2" stroke="none" stroke-width="0"/>
+<rect x="301" y="49.17" width="38" height="24.17" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="301" y="73.33" width="38" height="24.17" rx="0" fill="#f2f2f2" stroke="none" stroke-width="0"/>
+<rect x="301" y="97.5" width="38" height="24.17" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="301" y="121.67" width="38" height="24.17" rx="0" fill="#f2f2f2" stroke="none" stroke-width="0"/>
+<rect x="301" y="145.83" width="38" height="24.17" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="301" y="25" width="38" height="145" rx="2" fill="none" stroke="#5a5a5a" stroke-width="1.8"/>
+<line x1="301" y1="49.17" x2="339" y2="49.17" stroke="#8a8a8a" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="301" y1="73.33" x2="339" y2="73.33" stroke="#8a8a8a" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="301" y1="97.5" x2="339" y2="97.5" stroke="#8a8a8a" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="301" y1="121.67" x2="339" y2="121.67" stroke="#8a8a8a" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="301" y1="145.83" x2="339" y2="145.83" stroke="#8a8a8a" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="320" y1="25" x2="320" y2="170" stroke="#5a5a5a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="294" y="40.58" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#3f3f3f">A</text>
+<text x="294" y="64.75" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#3f3f3f">B</text>
+<text x="294" y="88.92" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#3f3f3f">C</text>
+<text x="294" y="113.08" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#3f3f3f">D</text>
+<text x="294" y="137.25" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#3f3f3f">E</text>
+<text x="294" y="161.42" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#3f3f3f">F</text>
+<circle cx="310" cy="37.08" r="5.5" fill="#3f3f3f"/>
+<circle cx="330" cy="85.42" r="5.5" fill="#3f3f3f"/>
+<circle cx="310" cy="109.58" r="5.5" fill="#3f3f3f"/>
+<circle cx="330" cy="157.92" r="5.5" fill="#3f3f3f"/>
+<circle cx="330" cy="61.25" r="5.5" fill="#1f6f8b"/>
+<circle cx="310" cy="85.42" r="5.5" fill="#1f6f8b"/>
+<circle cx="330" cy="133.75" r="5.5" fill="#1f6f8b"/>
+<text x="370" y="51" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#3f3f3f">higher</text>
+<text x="370" y="166" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#3f3f3f">lower</text>
+<circle cx="205" cy="203" r="5" fill="#3f3f3f"/>
+<text x="217" y="207" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#3f3f3f">course essays</text>
+<circle cx="347" cy="203" r="5" fill="#1f6f8b"/>
+<text x="359" y="207" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#3f3f3f">outside essays</text>
 </svg>

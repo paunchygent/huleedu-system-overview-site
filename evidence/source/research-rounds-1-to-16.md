@@ -14,7 +14,7 @@ In comparative judgment (CJ), a model judge compares essays in pairs. An outside
 
 The small pool limits the range of essays available for comparison in each course. The question is whether graded writing from the other course can widen that range and improve grade prediction. The tests added or replaced comparison essays with graded writing from the other course. When the other course supplied the comparison essays, error was higher than with same-course references. Using fewer comparisons did not change that ordering.
 
-![A vertical essay scale holds grey course essays with accent-coloured outside essays slotted among them.](/evidence/rounds/fam-1-borrowing-course-essays.svg)
+![A grade-banded course scale holds gray course essays with accent-colored outside essays slotted among them.](/evidence/rounds/fam-1-borrowing-course-essays.svg)
 
 *Graded essays from another course are placed among a course’s own essays to widen the comparison range.*
 
@@ -22,15 +22,15 @@ The small pool limits the range of essays available for comparison in each cours
 
 A grade's meaning depends on the collection's scale. The question is whether a conversion rule can make them comparable, and whether added comparisons can separate close levels. The tests converted one collection's scores directly, through an intermediate scale, or with a changed slope, then added comparisons to distinguish close grade steps. The conversion rules produced the same English 1 error, while indirect conversion lowered English 2 error against direct conversion. Added comparisons improved the scorer using converted grades, but original-grade training still gave lower error.
 
-![Arrows map dots on an outside grade scale onto a course grade scale, while two essay cards are paired for comparison.](/evidence/rounds/fam-2-converting-grades-comparisons.svg)
+![Outside numbered levels are converted onto a grade-banded course scale, then close levels are compared and separated.](/evidence/rounds/fam-2-converting-grades-comparisons.svg)
 
-*Essay grades are converted between scales, and extra pairwise comparisons are added to separate close levels.*
+*Essay grades are converted between scales, and extra pairwise comparisons separate close levels.*
 
 ### Sharing learning across collections
 
 Collections differ in their scales, rubrics, and writing tasks. The question is whether the model should treat them as one collection or keep some adjustments separate. The tests varied how much the collections shared and whether all essays were placed on one scale. Keeping some adjustments separate lowered English 1 error and raised English 2 error. Treating all collections as one raised error in both courses. When all essays were placed on one scale without adjustment, the combined scorer's final grades did not change.
 
-![Course and outside essay collections feed a shared scale through separate adjustment points above a sharing slider.](/evidence/rounds/fam-3-sharing-across-collections.svg)
+![Three panels show collections kept separate, partly sharing adjustments, or treated as one scale.](/evidence/rounds/fam-3-sharing-across-collections.svg)
 
 *Collections share part of their learning while keeping some adjustments separate rather than pooling everything.*
 
@@ -38,7 +38,7 @@ Collections differ in their scales, rubrics, and writing tasks. The question is 
 
 A converted donor grade carries uncertainty. The question is whether a range of possible grades handles that uncertainty better than one converted grade. The tests gave donors one converted grade or a range of possible grades, and compared original with converted grades on the same essays. A range of grades lowered English 1 error against one converted grade. When the same essays kept their original grades instead, error was lower in both courses.
 
-![Two identical outside essay cards stand beside scales, one carrying a single dot and the other a connected spread of three dots.](/evidence/rounds/fam-4-borrowed-essay-grade-labels.svg)
+![The same borrowed essay is shown with one converted grade and with three possible neighboring grades of different strength.](/evidence/rounds/fam-4-borrowed-essay-grade-labels.svg)
 
 *A borrowed essay carries either one converted grade or a spread of possible grades.*
 
@@ -46,7 +46,7 @@ A converted donor grade carries uncertainty. The question is whether a range of 
 
 Outside essays bring extra evidence, but they also bring scales and rubrics from another collection. The question is how much influence they should have and whether they should be used for every essay or only lower grades. The tests mixed essays from published collections in different proportions and sent outside examples only to lower English 2 grades. Giving donors full influence increased error, and an early English 1 improvement from mixing collections did not recur. Sending donors to lower grades reduced English 2 error against the matched comparison.
 
-![A cluster of outside essays passes through an amount slider toward the lower end of a course scale.](/evidence/rounds/fam-5-targeting-outside-essays.svg)
+![Small grade ladders compare few, some and many outside essays, and use at every grade or only lower grades.](/evidence/rounds/fam-5-targeting-outside-essays.svg)
 
 *Outside essays are varied in amount and directed toward the lower end of the course scale.*
 
@@ -54,7 +54,7 @@ Outside essays bring extra evidence, but they also bring scales and rubrics from
 
 A grade cutoff is the border between two grades. The question is whether essays near that border need a separate rule, and whether adding donors requires a new way of turning scores into grades. The tests used a separate comparison rule near a cutoff. After adding donors, they also changed or blended the rules that turned numerical scores into grades. At one English 2 cutoff, the linked rule performed the same as the same-course rule. The English 1 blend matched the existing scorer, while the English 2 blends raised error against their controls.
 
-![A horizontal score line crosses a grade cutoff, with a dashed border zone and arrows into lower and higher grade boxes.](/evidence/rounds/fam-6-grade-cutoffs-scores.svg)
+![Scores on a grade-banded scale cross a cutoff, and borderline examples feed lower and higher grade decisions.](/evidence/rounds/fam-6-grade-cutoffs-scores.svg)
 
 *Scores cross grade cutoffs through boundary rules before they are turned into final grades.*
 
@@ -62,7 +62,7 @@ A grade cutoff is the border between two grades. The question is whether essays 
 
 The final scorer combines several numerical signals. The question is whether the combination or the numerical description of the essay is the part that needs changing. The tests swapped individual score components and compared two numerical descriptions of an essay. One compressed the writing into numbers, while the other used a model trained on another collection's grade order. Early swaps changed few English 1 grades and no English 2 grades. Training on another collection's grade order lowered English 2 error compared with the compressed description. That approach also produced more errors of two or more steps than the established scorer.
 
-![An essay splits into two numerical descriptions that feed a signal combiner and then a score scale.](/evidence/rounds/fam-7-combining-score-signals.svg)
+![An essay feeds two numerical descriptions, both feed a signal combiner, and the combiner feeds a score scale.](/evidence/rounds/fam-7-combining-score-signals.svg)
 
 *An essay is described in different numerical ways before several signals are combined into a score.*
 
@@ -70,9 +70,9 @@ The final scorer combines several numerical signals. The question is whether the
 
 The judge's pairwise choices are evidence separate from final grades. The question is whether adding more pairwise choices, or choosing them more carefully, improves training. The tests added judge choices to training and varied the number of comparisons. Adding judge choices aimed at selected pairs raised error. More comparisons left English 1 unchanged and raised English 2 error.
 
-![Three essay pairs with chosen winners feed arrows into a shared scale.](/evidence/rounds/fam-8-adding-judge-comparisons.svg)
+![Essays with grades and three judged essay pairs feed a scorer, which feeds a grade-banded scale.](/evidence/rounds/fam-8-adding-judge-comparisons.svg)
 
-*A judge’s choices between essay pairs are added as training evidence for the shared scale.*
+*A judge’s choices between essay pairs are added as training evidence for the scorer.*
 
 ## What the results show
 
