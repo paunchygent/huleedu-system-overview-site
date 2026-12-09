@@ -95,14 +95,6 @@ The pool of graded exemplars is the present limit. More graded exemplars are nee
 
 Disagreement between judges is expected: in van Daal et al. (2017), 18–22 percent of individual decisions went against the final rank order, while the scales still reached reliabilities of .74–.86. Judges found pairs harder when the two texts lay close on the final scale, and decisions that went against the final order felt hard however far apart the texts lay.
 
-## Limits
-
-- No available study times the comparison of 250–600-word essays written by Swedish upper-secondary students in L2 English. The estimates above transfer L1 reading rates.
-- Estimates of total cost range from parity to substantially more time for CJ: Coertjens et al. (2017) report parity, Steedle and Ferrara (2016) 17 percent more time for CJ at a reliability of .80, when median comparison time is set against mean rubric time (about 76 percent more with mean times on both sides, and about 2.3 to 3.5 times as much at the .89–.90 reached with all judgments, by my calculation from the paper's numbers), McMahon and Jones (2015) about 14 hours of judging against about 3 hours of single marking, and Bouwer et al. (2024) warn that CJ can take longer.
-- Scale reliability is not agreement between raters, and it does not by itself establish validity. Adaptive pairing can also inflate reported reliability (Verhavert et al., 2019).
-- Distances and band widths are model estimates for one panel and one set of essays. No available study shows whether a Swedish teacher panel's scale reproduces the national grade levels, or whether band widths found by one panel recur with another.
-- Rubric scores scaled with MFRM also yield interval-level measures with rater severity adjusted. The advantage claimed here for CJ is severity removed from each decision, finer within-band separation than MFRM of holistic grades, and direct placement of exemplars, not interval measurement as such.
-
 ## References
 
 Barkaoui, K. (2008). *Effects of scoring method and rater experience on ESL essay rating processes and outcomes* [Doctoral dissertation, University of Toronto].
