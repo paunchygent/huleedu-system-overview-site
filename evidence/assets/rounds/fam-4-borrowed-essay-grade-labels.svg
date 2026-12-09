@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="Two identical outside essay cards stand beside scales, one carrying a single dot and the other a connected spread of three dots.">
+<desc>Two identical outside essay cards stand beside scales, one carrying a single dot and the other a connected spread of three dots.</desc>
+<defs>
+  <marker id="arrow-grey" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L8,4 L0,8 z" fill="#5a5a5a"/>
+  </marker>
+  <marker id="arrow-accent" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f6f8b"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="640" height="220" fill="#ffffff"/>
+<rect x="162" y="15" width="36" height="42" rx="3" fill="#ffffff" stroke="#1f6f8b" stroke-width="2"/>
+<line x1="169.92" y1="26.76" x2="190.08" y2="26.76" stroke="#8a8a8a" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="169.92" y1="35.16" x2="190.08" y2="35.16" stroke="#8a8a8a" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="169.92" y1="43.56" x2="190.08" y2="43.56" stroke="#8a8a8a" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="442" y="15" width="36" height="42" rx="3" fill="#ffffff" stroke="#1f6f8b" stroke-width="2"/>
+<line x1="449.92" y1="26.76" x2="470.08" y2="26.76" stroke="#8a8a8a" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="449.92" y1="35.16" x2="470.08" y2="35.16" stroke="#8a8a8a" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="449.92" y1="43.56" x2="470.08" y2="43.56" stroke="#8a8a8a" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="180" y1="66" x2="180" y2="164" stroke="#5a5a5a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="171" y1="66.0" x2="189" y2="66.0" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
+<line x1="171" y1="90.5" x2="189" y2="90.5" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
+<line x1="171" y1="115.0" x2="189" y2="115.0" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
+<line x1="171" y1="139.5" x2="189" y2="139.5" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
+<line x1="171" y1="164.0" x2="189" y2="164.0" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
+<line x1="460" y1="66" x2="460" y2="164" stroke="#5a5a5a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="451" y1="66.0" x2="469" y2="66.0" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
+<line x1="451" y1="90.5" x2="469" y2="90.5" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
+<line x1="451" y1="115.0" x2="469" y2="115.0" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
+<line x1="451" y1="139.5" x2="469" y2="139.5" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
+<line x1="451" y1="164.0" x2="469" y2="164.0" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
+<circle cx="180" cy="112" r="8" fill="#1f6f8b"/>
+<line x1="460" y1="88" x2="460" y2="140" stroke="#1f6f8b" stroke-width="2" stroke-linecap="round"/>
+<circle cx="460" cy="88" r="6.5" fill="#1f6f8b"/>
+<circle cx="460" cy="114" r="6.5" fill="#1f6f8b"/>
+<circle cx="460" cy="140" r="6.5" fill="#1f6f8b"/>
+<text x="180" y="198" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3f3f3f">one grade</text>
+<text x="460" y="198" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3f3f3f">grade spread</text>
+</svg>

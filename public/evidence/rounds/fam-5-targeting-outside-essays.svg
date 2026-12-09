@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="A cluster of outside essays passes through an amount slider toward the lower end of a course scale.">
+<desc>A cluster of outside essays passes through an amount slider toward the lower end of a course scale.</desc>
+<defs>
+  <marker id="arrow-grey" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L8,4 L0,8 z" fill="#5a5a5a"/>
+  </marker>
+  <marker id="arrow-accent" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f6f8b"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="640" height="220" fill="#ffffff"/>
+<circle cx="70" cy="47" r="5.8" fill="#1f6f8b"/>
+<circle cx="95" cy="57" r="5.8" fill="#1f6f8b"/>
+<circle cx="120" cy="47" r="5.8" fill="#1f6f8b"/>
+<circle cx="145" cy="57" r="5.8" fill="#1f6f8b"/>
+<circle cx="170" cy="47" r="5.8" fill="#1f6f8b"/>
+<circle cx="195" cy="57" r="5.8" fill="#1f6f8b"/>
+<text x="132" y="24" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3f3f3f">outside essays</text>
+<text x="155" y="87" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3f3f3f">how many</text>
+<line x1="75" y1="103" x2="240" y2="103" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round" marker-start="url(#arrow-grey)" marker-end="url(#arrow-grey)"/>
+<circle cx="155" cy="103" r="6" fill="#ffffff" stroke="#5a5a5a" stroke-width="2"/>
+<text x="75" y="128" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3f3f3f">few</text>
+<text x="240" y="128" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3f3f3f">many</text>
+<path d="M245 55 C305 58 345 105 392 132" fill="none" stroke="#1f6f8b" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-accent)"/>
+<line x1="430" y1="35" x2="430" y2="170" stroke="#5a5a5a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="421" y1="35.0" x2="439" y2="35.0" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
+<line x1="421" y1="68.75" x2="439" y2="68.75" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
+<line x1="421" y1="102.5" x2="439" y2="102.5" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
+<line x1="421" y1="136.25" x2="439" y2="136.25" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
+<line x1="421" y1="170.0" x2="439" y2="170.0" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
+<line x1="430" y1="46" x2="420" y2="46" stroke="#8a8a8a" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="420" cy="46" r="6.5" fill="#3f3f3f"/>
+<line x1="430" y1="72" x2="440" y2="72" stroke="#8a8a8a" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="440" cy="72" r="6.5" fill="#3f3f3f"/>
+<line x1="430" y1="97" x2="420" y2="97" stroke="#8a8a8a" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="420" cy="97" r="6.5" fill="#3f3f3f"/>
+<line x1="430" y1="119" x2="440" y2="119" stroke="#8a8a8a" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="440" cy="119" r="6.5" fill="#3f3f3f"/>
+<line x1="430" y1="151" x2="420" y2="151" stroke="#8a8a8a" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="420" cy="151" r="6.5" fill="#3f3f3f"/>
+<line x1="430" y1="132" x2="442" y2="132" stroke="#1f6f8b" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="442" cy="132" r="6.5" fill="#1f6f8b"/>
+<line x1="430" y1="149" x2="442" y2="149" stroke="#1f6f8b" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="442" cy="149" r="6.5" fill="#1f6f8b"/>
+<line x1="430" y1="165" x2="442" y2="165" stroke="#1f6f8b" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="442" cy="165" r="6.5" fill="#1f6f8b"/>
+<line x1="474" y1="124" x2="474" y2="172" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
+<line x1="468" y1="124" x2="474" y2="124" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
+<line x1="468" y1="172" x2="474" y2="172" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
+<text x="484" y="151" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3f3f3f">lower end</text>
+<circle cx="316" cy="198" r="5.5" fill="#3f3f3f"/>
+<text x="332" y="203" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3f3f3f">course essays</text>
+<circle cx="462" cy="198" r="5.5" fill="#1f6f8b"/>
+<text x="478" y="203" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3f3f3f">outside essays</text>
+</svg>

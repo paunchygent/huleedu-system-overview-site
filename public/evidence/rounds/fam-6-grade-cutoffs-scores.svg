@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="A horizontal score line crosses a grade cutoff, with a dashed border zone and arrows into lower and higher grade boxes.">
+<desc>A horizontal score line crosses a grade cutoff, with a dashed border zone and arrows into lower and higher grade boxes.</desc>
+<defs>
+  <marker id="arrow-grey" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L8,4 L0,8 z" fill="#5a5a5a"/>
+  </marker>
+  <marker id="arrow-accent" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L8,4 L0,8 z" fill="#1f6f8b"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="640" height="220" fill="#ffffff"/>
+<line x1="70" y1="96" x2="570" y2="96" stroke="#5a5a5a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="70.0" y1="88" x2="70.0" y2="104" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
+<line x1="170.0" y1="88" x2="170.0" y2="104" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
+<line x1="270.0" y1="88" x2="270.0" y2="104" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
+<line x1="370.0" y1="88" x2="370.0" y2="104" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
+<line x1="470.0" y1="88" x2="470.0" y2="104" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
+<line x1="570.0" y1="88" x2="570.0" y2="104" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
+<text x="70" y="72" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3f3f3f">score</text>
+<line x1="330" y1="50" x2="330" y2="145" stroke="#5a5a5a" stroke-width="2.4" stroke-linecap="round"/>
+<text x="330" y="36" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3f3f3f">grade cutoff</text>
+<rect x="270" y="63" width="120" height="68" rx="10" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="112" cy="96" r="6.5" fill="#3f3f3f"/>
+<circle cx="182" cy="96" r="6.5" fill="#3f3f3f"/>
+<circle cx="296" cy="96" r="6.5" fill="#1f6f8b"/>
+<circle cx="364" cy="96" r="6.5" fill="#1f6f8b"/>
+<circle cx="454" cy="96" r="6.5" fill="#3f3f3f"/>
+<circle cx="530" cy="96" r="6.5" fill="#3f3f3f"/>
+<text x="330" y="158" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3f3f3f">border zone</text>
+<line x1="205" y1="108" x2="220" y2="171" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-grey)"/>
+<line x1="455" y1="108" x2="430" y2="171" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-grey)"/>
+<rect x="150" y="174" width="140" height="29" rx="5" fill="#ffffff" stroke="#5a5a5a" stroke-width="2"/>
+<rect x="350" y="174" width="140" height="29" rx="5" fill="#ffffff" stroke="#5a5a5a" stroke-width="2"/>
+<text x="220" y="194" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#3f3f3f">lower grade</text>
+<text x="420" y="194" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#3f3f3f">higher grade</text>
+</svg>
