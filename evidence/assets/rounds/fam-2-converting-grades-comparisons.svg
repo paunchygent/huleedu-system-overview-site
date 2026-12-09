@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="Arrows map dots on an outside grade scale onto a course grade scale, while two essay cards are paired for comparison.">
-<desc>Arrows map dots on an outside grade scale onto a course grade scale, while two essay cards are paired for comparison.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 285" role="img" aria-label="Outside numbered levels are converted onto a grade-banded course scale, then close levels are compared and separated.">
+<desc>Outside numbered levels are converted onto a grade-banded course scale, then close levels are compared and separated.</desc>
 <defs>
   <marker id="arrow-grey" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
     <path d="M0,0 L8,4 L0,8 z" fill="#5a5a5a"/>
@@ -8,42 +8,115 @@
     <path d="M0,0 L8,4 L0,8 z" fill="#1f6f8b"/>
   </marker>
 </defs>
-<rect x="0" y="0" width="640" height="220" fill="#ffffff"/>
-<line x1="58" y1="42" x2="58" y2="158" stroke="#5a5a5a" stroke-width="2.4" stroke-linecap="round"/>
-<line x1="49" y1="42.0" x2="67" y2="42.0" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
-<line x1="49" y1="71.0" x2="67" y2="71.0" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
-<line x1="49" y1="100.0" x2="67" y2="100.0" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
-<line x1="49" y1="129.0" x2="67" y2="129.0" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
-<line x1="49" y1="158.0" x2="67" y2="158.0" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
-<line x1="270" y1="42" x2="270" y2="158" stroke="#5a5a5a" stroke-width="2.4" stroke-linecap="round"/>
-<line x1="261" y1="42.0" x2="279" y2="42.0" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
-<line x1="261" y1="71.0" x2="279" y2="71.0" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
-<line x1="261" y1="100.0" x2="279" y2="100.0" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
-<line x1="261" y1="129.0" x2="279" y2="129.0" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
-<line x1="261" y1="158.0" x2="279" y2="158.0" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
-<path d="M68 50 C125 42 195 58 260 66" fill="none" stroke="#1f6f8b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-accent)"/>
-<path d="M68 80 C125 72 195 80 260 88" fill="none" stroke="#1f6f8b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-accent)"/>
-<path d="M68 110 C125 102 195 100 260 108" fill="none" stroke="#1f6f8b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-accent)"/>
-<path d="M68 144 C125 136 195 130 260 138" fill="none" stroke="#1f6f8b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-accent)"/>
-<circle cx="58" cy="50" r="6.5" fill="#1f6f8b"/>
-<circle cx="58" cy="80" r="6.5" fill="#1f6f8b"/>
-<circle cx="58" cy="110" r="6.5" fill="#1f6f8b"/>
-<circle cx="58" cy="144" r="6.5" fill="#1f6f8b"/>
-<circle cx="270" cy="66" r="6.5" fill="#3f3f3f"/>
-<circle cx="270" cy="88" r="6.5" fill="#3f3f3f"/>
-<circle cx="270" cy="108" r="6.5" fill="#3f3f3f"/>
-<circle cx="270" cy="138" r="6.5" fill="#3f3f3f"/>
-<text x="58" y="190" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3f3f3f">outside scale</text>
-<text x="270" y="190" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3f3f3f">course scale</text>
-<rect x="398" y="55" width="38" height="52" rx="3" fill="#ffffff" stroke="#5a5a5a" stroke-width="2"/>
-<line x1="406.36" y1="69.56" x2="427.64" y2="69.56" stroke="#8a8a8a" stroke-width="1.5" stroke-linecap="round"/>
-<line x1="406.36" y1="79.96000000000001" x2="427.64" y2="79.96000000000001" stroke="#8a8a8a" stroke-width="1.5" stroke-linecap="round"/>
-<line x1="406.36" y1="90.36" x2="427.64" y2="90.36" stroke="#8a8a8a" stroke-width="1.5" stroke-linecap="round"/>
-<rect x="512" y="55" width="38" height="52" rx="3" fill="#ffffff" stroke="#5a5a5a" stroke-width="2"/>
-<line x1="520.36" y1="69.56" x2="541.64" y2="69.56" stroke="#8a8a8a" stroke-width="1.5" stroke-linecap="round"/>
-<line x1="520.36" y1="79.96000000000001" x2="541.64" y2="79.96000000000001" stroke="#8a8a8a" stroke-width="1.5" stroke-linecap="round"/>
-<line x1="520.36" y1="90.36" x2="541.64" y2="90.36" stroke="#8a8a8a" stroke-width="1.5" stroke-linecap="round"/>
-<line x1="444" y1="81" x2="504" y2="81" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round" marker-start="url(#arrow-grey)" marker-end="url(#arrow-grey)"/>
-<text x="476" y="136" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3f3f3f">close levels</text>
-<text x="476" y="190" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3f3f3f">added comparisons</text>
+<rect x="0" y="0" width="640" height="285" fill="#ffffff"/>
+<line x1="65" y1="45" x2="65" y2="190" stroke="#5a5a5a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="58" y1="190" x2="72" y2="190" stroke="#5a5a5a" stroke-width="1.6" stroke-linecap="round"/>
+<text x="53" y="194" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#3f3f3f">1</text>
+<line x1="58" y1="153.75" x2="72" y2="153.75" stroke="#5a5a5a" stroke-width="1.6" stroke-linecap="round"/>
+<text x="53" y="157.75" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#3f3f3f">2</text>
+<line x1="58" y1="117.5" x2="72" y2="117.5" stroke="#5a5a5a" stroke-width="1.6" stroke-linecap="round"/>
+<text x="53" y="121.5" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#3f3f3f">3</text>
+<line x1="58" y1="81.25" x2="72" y2="81.25" stroke="#5a5a5a" stroke-width="1.6" stroke-linecap="round"/>
+<text x="53" y="85.25" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#3f3f3f">4</text>
+<line x1="58" y1="45" x2="72" y2="45" stroke="#5a5a5a" stroke-width="1.6" stroke-linecap="round"/>
+<text x="53" y="49" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#3f3f3f">5</text>
+<rect x="208" y="35" width="34" height="27.5" rx="0" fill="#f2f2f2" stroke="none" stroke-width="0"/>
+<rect x="208" y="62.5" width="34" height="27.5" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="208" y="90" width="34" height="27.5" rx="0" fill="#f2f2f2" stroke="none" stroke-width="0"/>
+<rect x="208" y="117.5" width="34" height="27.5" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="208" y="145" width="34" height="27.5" rx="0" fill="#f2f2f2" stroke="none" stroke-width="0"/>
+<rect x="208" y="172.5" width="34" height="27.5" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="208" y="35" width="34" height="165" rx="2" fill="none" stroke="#5a5a5a" stroke-width="1.8"/>
+<line x1="208" y1="62.5" x2="242" y2="62.5" stroke="#8a8a8a" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="208" y1="90" x2="242" y2="90" stroke="#8a8a8a" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="208" y1="117.5" x2="242" y2="117.5" stroke="#8a8a8a" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="208" y1="145" x2="242" y2="145" stroke="#8a8a8a" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="208" y1="172.5" x2="242" y2="172.5" stroke="#8a8a8a" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="225" y1="35" x2="225" y2="200" stroke="#5a5a5a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="249" y="51.9" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#3f3f3f">A</text>
+<text x="249" y="79.4" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#3f3f3f">B</text>
+<text x="249" y="106.9" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#3f3f3f">C</text>
+<text x="249" y="134.4" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#3f3f3f">D</text>
+<text x="249" y="161.9" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#3f3f3f">E</text>
+<text x="249" y="189.4" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#3f3f3f">F</text>
+<circle cx="217" cy="76.25" r="5" fill="#3f3f3f"/>
+<circle cx="217" cy="131.25" r="5" fill="#3f3f3f"/>
+<circle cx="217" cy="158.75" r="5" fill="#3f3f3f"/>
+<circle cx="217" cy="186.25" r="5" fill="#3f3f3f"/>
+<path d="M72 45 C116 38 158 69.25 202 76.25" fill="none" stroke="#1f6f8b" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-accent)"/>
+<path d="M72 81.25 C116 74.25 158 96.75 202 103.75" fill="none" stroke="#1f6f8b" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-accent)"/>
+<path d="M72 117.5 C116 110.5 158 124.25 202 131.25" fill="none" stroke="#1f6f8b" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-accent)"/>
+<path d="M72 153.75 C116 146.75 158 151.75 202 158.75" fill="none" stroke="#1f6f8b" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-accent)"/>
+<circle cx="65" cy="45" r="5" fill="#1f6f8b"/>
+<circle cx="65" cy="81.25" r="5" fill="#1f6f8b"/>
+<circle cx="65" cy="117.5" r="5" fill="#1f6f8b"/>
+<circle cx="65" cy="153.75" r="5" fill="#1f6f8b"/>
+<circle cx="233" cy="76.25" r="5" fill="#1f6f8b"/>
+<circle cx="233" cy="103.75" r="5" fill="#1f6f8b"/>
+<circle cx="233" cy="131.25" r="5" fill="#1f6f8b"/>
+<circle cx="233" cy="158.75" r="5" fill="#1f6f8b"/>
+<text x="150" y="273" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3f3f3f">converting</text>
+<rect x="371" y="43" width="28" height="14" rx="0" fill="#f2f2f2" stroke="none" stroke-width="0"/>
+<rect x="371" y="57" width="28" height="14" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="371" y="71" width="28" height="14" rx="0" fill="#f2f2f2" stroke="none" stroke-width="0"/>
+<rect x="371" y="85" width="28" height="14" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="371" y="99" width="28" height="14" rx="0" fill="#f2f2f2" stroke="none" stroke-width="0"/>
+<rect x="371" y="113" width="28" height="14" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="371" y="43" width="28" height="84" rx="2" fill="none" stroke="#5a5a5a" stroke-width="1.8"/>
+<line x1="371" y1="57" x2="399" y2="57" stroke="#8a8a8a" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="371" y1="71" x2="399" y2="71" stroke="#8a8a8a" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="371" y1="85" x2="399" y2="85" stroke="#8a8a8a" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="371" y1="99" x2="399" y2="99" stroke="#8a8a8a" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="371" y1="113" x2="399" y2="113" stroke="#8a8a8a" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="385" y1="43" x2="385" y2="127" stroke="#5a5a5a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="364" y="53.15" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#3f3f3f">A</text>
+<text x="364" y="67.15" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#3f3f3f">B</text>
+<text x="364" y="81.15" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#3f3f3f">C</text>
+<text x="364" y="95.15" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#3f3f3f">D</text>
+<text x="364" y="109.15" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#3f3f3f">E</text>
+<text x="364" y="123.15" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#3f3f3f">F</text>
+<text x="385" y="31" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#3f3f3f">before</text>
+<circle cx="378" cy="64" r="4.2" fill="#3f3f3f"/>
+<circle cx="392" cy="92" r="4.2" fill="#3f3f3f"/>
+<circle cx="378" cy="120" r="4.2" fill="#3f3f3f"/>
+<circle cx="381" cy="78" r="4.5" fill="#1f6f8b"/>
+<circle cx="389" cy="78" r="4.5" fill="#1f6f8b"/>
+<rect x="455" y="78" width="32" height="42" rx="3" fill="#ffffff" stroke="#1f6f8b" stroke-width="2"/>
+<line x1="462.04" y1="89.76" x2="479.96" y2="89.76" stroke="#8a8a8a" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="462.04" y1="98.16" x2="479.96" y2="98.16" stroke="#8a8a8a" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="462.04" y1="106.56" x2="479.96" y2="106.56" stroke="#8a8a8a" stroke-width="1.4" stroke-linecap="round"/>
+<rect x="535" y="78" width="32" height="42" rx="3" fill="#ffffff" stroke="#1f6f8b" stroke-width="2"/>
+<line x1="542.04" y1="89.76" x2="559.96" y2="89.76" stroke="#8a8a8a" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="542.04" y1="98.16" x2="559.96" y2="98.16" stroke="#8a8a8a" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="542.04" y1="106.56" x2="559.96" y2="106.56" stroke="#8a8a8a" stroke-width="1.4" stroke-linecap="round"/>
+<text x="511" y="103" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3f3f3f" font-weight="bold">vs</text>
+<text x="471" y="137" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#3f3f3f">level 4</text>
+<text x="551" y="137" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#3f3f3f">level 3</text>
+<text x="511" y="160" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#3f3f3f">extra comparison</text>
+<rect x="371" y="169" width="28" height="14" rx="0" fill="#f2f2f2" stroke="none" stroke-width="0"/>
+<rect x="371" y="183" width="28" height="14" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="371" y="197" width="28" height="14" rx="0" fill="#f2f2f2" stroke="none" stroke-width="0"/>
+<rect x="371" y="211" width="28" height="14" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="371" y="225" width="28" height="14" rx="0" fill="#f2f2f2" stroke="none" stroke-width="0"/>
+<rect x="371" y="239" width="28" height="14" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="371" y="169" width="28" height="84" rx="2" fill="none" stroke="#5a5a5a" stroke-width="1.8"/>
+<line x1="371" y1="183" x2="399" y2="183" stroke="#8a8a8a" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="371" y1="197" x2="399" y2="197" stroke="#8a8a8a" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="371" y1="211" x2="399" y2="211" stroke="#8a8a8a" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="371" y1="225" x2="399" y2="225" stroke="#8a8a8a" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="371" y1="239" x2="399" y2="239" stroke="#8a8a8a" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="385" y1="169" x2="385" y2="253" stroke="#5a5a5a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="364" y="179.15" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#3f3f3f">A</text>
+<text x="364" y="193.15" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#3f3f3f">B</text>
+<text x="364" y="207.15" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#3f3f3f">C</text>
+<text x="364" y="221.15" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#3f3f3f">D</text>
+<text x="364" y="235.15" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#3f3f3f">E</text>
+<text x="364" y="249.15" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#3f3f3f">F</text>
+<text x="385" y="157" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#3f3f3f">after</text>
+<circle cx="378" cy="190" r="4.2" fill="#3f3f3f"/>
+<circle cx="392" cy="218" r="4.2" fill="#3f3f3f"/>
+<circle cx="378" cy="246" r="4.2" fill="#3f3f3f"/>
+<circle cx="385" cy="204" r="4.7" fill="#1f6f8b"/>
+<circle cx="385" cy="232" r="4.7" fill="#1f6f8b"/>
+<text x="492" y="273" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3f3f3f">adding comparisons</text>
 </svg>
