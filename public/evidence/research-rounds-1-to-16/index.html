@@ -21,188 +21,190 @@
 <p><span id="what-the-rounds-were-for"></span></p>
 <h2>What the rounds were for</h2>
 <p>Rounds 1 to 16 examined whether comparative judgment (CJ) scale linking, donor corpora, text representations and fusion rules could improve English 1 and English 2 essay grade prediction beyond the scorers trained and judged within each course. The early work ranked 27 candidates and answered five questions from the probe results; the later work reproduced and froze the alpha scorers, tested further linked and native recipes on the same held essays, diagnosed the remaining alpha misses and prepared a rated-panel proposal. The fixed held set was 65 English 1 and 82 English 2 essays in the scale-linking rounds. This document reports the archive findings only.</p>
-<p><span id="what-each-round-or-round-group-tested"></span></p>
-<h2>What each round or round group tested</h2>
+<p><span id="what-the-experiments-tested"></span></p>
+<h2>What the experiments tested</h2>
+<p>Scale linking addresses a practical shortage: the pool of graded Swedish essays is small. Large public collections of graded essays exist, but they use other scales and rubrics. The experiments ask whether a model judge&#39;s comparisons can put them on one scale, so the outside essays can help predict grades.</p>
+<p>In comparative judgment (CJ), a model judge compares essays in pairs. An outside essay used as evidence is a donor. A control is the matched comparison used to judge a change. Mean grade error is the average distance between a predicted grade and the reference grade in grade steps; lower values are better.</p>
+<p><span id="borrowing-essays-from-the-other-course"></span></p>
+<h3>Borrowing essays from the other course</h3>
+<p>The small pool limits the range of essays available for comparison in each course. The question is whether graded writing from the other course can widen that range and improve grade prediction. The tests added or replaced comparison essays with graded writing from the other course. When the other course supplied the comparison essays, error was higher than with same-course references. Using fewer comparisons did not change that ordering.</p>
+<p><img src="/evidence/rounds/fam-1-borrowing-course-essays.svg" alt="A vertical essay scale holds grey course essays with accent-coloured outside essays slotted among them."></p>
+<p><em>Graded essays from another course are placed among a course’s own essays to widen the comparison range.</em></p>
+<p><span id="converting-grades-and-adding-comparisons"></span></p>
+<h3>Converting grades and adding comparisons</h3>
+<p>A grade&#39;s meaning depends on the collection&#39;s scale. The question is whether a conversion rule can make them comparable, and whether added comparisons can separate close levels. The tests converted one collection&#39;s scores directly, through an intermediate scale, or with a changed slope, then added comparisons to distinguish close grade steps. The conversion rules produced the same English 1 error, while indirect conversion lowered English 2 error against direct conversion. Added comparisons improved the scorer using converted grades, but original-grade training still gave lower error.</p>
+<p><img src="/evidence/rounds/fam-2-converting-grades-comparisons.svg" alt="Arrows map dots on an outside grade scale onto a course grade scale, while two essay cards are paired for comparison."></p>
+<p><em>Essay grades are converted between scales, and extra pairwise comparisons are added to separate close levels.</em></p>
+<p><span id="sharing-learning-across-collections"></span></p>
+<h3>Sharing learning across collections</h3>
+<p>Collections differ in their scales, rubrics, and writing tasks. The question is whether the model should treat them as one collection or keep some adjustments separate. The tests varied how much the collections shared and whether all essays were placed on one scale. Keeping some adjustments separate lowered English 1 error and raised English 2 error. Treating all collections as one raised error in both courses. When all essays were placed on one scale without adjustment, the combined scorer&#39;s final grades did not change.</p>
+<p><img src="/evidence/rounds/fam-3-sharing-across-collections.svg" alt="Course and outside essay collections feed a shared scale through separate adjustment points above a sharing slider."></p>
+<p><em>Collections share part of their learning while keeping some adjustments separate rather than pooling everything.</em></p>
+<p><span id="choosing-grades-for-borrowed-essays"></span></p>
+<h3>Choosing grades for borrowed essays</h3>
+<p>A converted donor grade carries uncertainty. The question is whether a range of possible grades handles that uncertainty better than one converted grade. The tests gave donors one converted grade or a range of possible grades, and compared original with converted grades on the same essays. A range of grades lowered English 1 error against one converted grade. When the same essays kept their original grades instead, error was lower in both courses.</p>
+<p><img src="/evidence/rounds/fam-4-borrowed-essay-grade-labels.svg" alt="Two identical outside essay cards stand beside scales, one carrying a single dot and the other a connected spread of three dots."></p>
+<p><em>A borrowed essay carries either one converted grade or a spread of possible grades.</em></p>
+<p><span id="how-many-outside-essays-to-use-and-where"></span></p>
+<h3>How many outside essays to use, and where</h3>
+<p>Outside essays bring extra evidence, but they also bring scales and rubrics from another collection. The question is how much influence they should have and whether they should be used for every essay or only lower grades. The tests mixed essays from published collections in different proportions and sent outside examples only to lower English 2 grades. Giving donors full influence increased error, and an early English 1 improvement from mixing collections did not recur. Sending donors to lower grades reduced English 2 error against the matched comparison.</p>
+<p><img src="/evidence/rounds/fam-5-targeting-outside-essays.svg" alt="A cluster of outside essays passes through an amount slider toward the lower end of a course scale."></p>
+<p><em>Outside essays are varied in amount and directed toward the lower end of the course scale.</em></p>
+<p><span id="grade-cutoffs-and-turning-scores-into-grades"></span></p>
+<h3>Grade cutoffs and turning scores into grades</h3>
+<p>A grade cutoff is the border between two grades. The question is whether essays near that border need a separate rule, and whether adding donors requires a new way of turning scores into grades. The tests used a separate comparison rule near a cutoff. After adding donors, they also changed or blended the rules that turned numerical scores into grades. At one English 2 cutoff, the linked rule performed the same as the same-course rule. The English 1 blend matched the existing scorer, while the English 2 blends raised error against their controls.</p>
+<p><img src="/evidence/rounds/fam-6-grade-cutoffs-scores.svg" alt="A horizontal score line crosses a grade cutoff, with a dashed border zone and arrows into lower and higher grade boxes."></p>
+<p><em>Scores cross grade cutoffs through boundary rules before they are turned into final grades.</em></p>
+<p><span id="combining-scores-and-describing-essays-numerically"></span></p>
+<h3>Combining scores and describing essays numerically</h3>
+<p>The final scorer combines several numerical signals. The question is whether the combination or the numerical description of the essay is the part that needs changing. The tests swapped individual score components and compared two numerical descriptions of an essay. One compressed the writing into numbers, while the other used a model trained on another collection&#39;s grade order. Early swaps changed few English 1 grades and no English 2 grades. Training on another collection&#39;s grade order lowered English 2 error compared with the compressed description. That approach also produced more errors of two or more steps than the established scorer.</p>
+<p><img src="/evidence/rounds/fam-7-combining-score-signals.svg" alt="An essay splits into two numerical descriptions that feed a signal combiner and then a score scale."></p>
+<p><em>An essay is described in different numerical ways before several signals are combined into a score.</em></p>
+<p><span id="adding-judge-comparisons"></span></p>
+<h3>Adding judge comparisons</h3>
+<p>The judge&#39;s pairwise choices are evidence separate from final grades. The question is whether adding more pairwise choices, or choosing them more carefully, improves training. The tests added judge choices to training and varied the number of comparisons. Adding judge choices aimed at selected pairs raised error. More comparisons left English 1 unchanged and raised English 2 error.</p>
+<p><img src="/evidence/rounds/fam-8-adding-judge-comparisons.svg" alt="Three essay pairs with chosen winners feed arrows into a shared scale."></p>
+<p><em>A judge’s choices between essay pairs are added as training evidence for the shared scale.</em></p>
+<p><span id="what-the-results-show"></span></p>
+<h2>What the results show</h2>
+<p>Some controls remove donors. Others keep the same essays but use original rather than converted grades. The numbers in the table are mean grade error.</p>
 <table>
 <thead>
 <tr>
-<th>Round or rounds</th>
-<th>What was tested</th>
-<th>Data and number of essays or exemplars</th>
+<th>Matched control comparison</th>
+<th align="right">Changed</th>
+<th align="right">Control</th>
 </tr>
 </thead>
 <tbody><tr>
-<td>1–6</td>
-<td>A results table of 27 candidates and five questions answered from the probe results; the task also included the D3 complete-coverage rerun.</td>
-<td>The standing held-out result used 82 English 2 and 65 English 1 essays.</td>
+<td>English 2 conversion through an intermediate scale</td>
+<td align="right">.427</td>
+<td align="right">.439 with direct conversion</td>
 </tr>
 <tr>
-<td>7</td>
-<td>The round ran new English-grade trials against four same-row incumbents. The trials covered vertical references, link shapes, joint geometry, shared or independent link draws, exemplar curation, soft donor labels, mechanism transfer, donor influence, boundary experts, scorer recalibration and donor-dose curves.</td>
-<td>The fixed held set was 65 English 1 and 82 English 2 essays.</td>
+<td>English 1 donors given a range of grades instead of a single converted grade</td>
+<td align="right">.523</td>
+<td align="right">.985 with a single grade</td>
 </tr>
 <tr>
-<td>8</td>
-<td>The round mixed native scores by corpus size, built corpus grade-point crosswalks from saved judgments only, and tested fusion swaps of frozen accepted heads; no new judgments fed any fit.</td>
-<td>The no-PERSUADE build had 10,809 rows: 5,443 ELLIPSE, 4,719 Write &amp; Improve and 500 ICLE rows with 493 usable grades, plus the exact 147 targets.</td>
-</tr>
-<tr>
-<td>9</td>
-<td>Refitted grade-step links using the new comparisons and measured a matched ELLIPSE-only control for each corpus-size embedding and whitebox refit.</td>
-<td>The same 65 English 1 and 82 English 2 held essays were the scoring scope.</td>
-</tr>
-<tr>
-<td>10</td>
-<td>The round tested actual fusion and representation arms, finalized the joint geometry, evaluated that geometry on fixed text and whitebox inputs, and tested standalone and curation variants.</td>
-<td>The joint-geometry evaluation used the full 147 held essays.</td>
-</tr>
-<tr>
-<td>11</td>
-<td>Reproducibility and parity of the alpha recipes, historical fold parity, distinct full-native calibration, archive census, truncation and windowing checks, and preparation of scale-linking inputs.</td>
-<td>The proof used seven distinct historical CJ frames; the held scoreboard used the shared per-course essays.</td>
-</tr>
-<tr>
-<td>12</td>
-<td>Judging of the certified P1/P3 packets, a refit of the grade-scale link with the resulting decisions, and scorer contrasts on per-step linked grades.</td>
-<td>The packets yielded 1,624 accepted decoded pairs with 17 ties; the scorer contrasts used the same 65 English 1 and 82 English 2 essays.</td>
-</tr>
-<tr>
-<td>13</td>
-<td>The round ran adaptive list-first comparison waves, scored linked maps, contrasted doses and vintages, screened combiners and fusion rules, and measured cost and benefit.</td>
-<td>The held set was exactly 65 English 1 and 82 English 2 essays; the combined W1 readout included 12,661 comparisons and the cumulative W2 readout 14,911 comparisons.</td>
-</tr>
-<tr>
-<td>14</td>
-<td>Exact recipe reruns, mechanism and sensitivity checks, archive orientation and overlap checks, and controls for essay offsets and uncertainty.</td>
-<td>The report repeatedly uses the 147 placed scores and states that they are not independent replications.</td>
-</tr>
-<tr>
-<td>15</td>
-<td>Every placed held miss in alpha v001, with exact cases as controls, using stored numerical data and judgment outcomes rather than essay text.</td>
-<td>There were 16 misses among 65 English 1 essays, 24 among 82 English 2 essays, and 107 exact controls.</td>
-</tr>
-<tr>
-<td>16</td>
-<td>A proposed English 2-first calibration pilot with independent criterion-based marking, prioritizing difficult grade boundaries; nothing was executed under the proposal.</td>
-<td>The proposed design is 72 authentic essays across four verified existing assignment families, six course-qualified raters and three independent marks per new essay.</td>
+<td>English 2 earlier conversion on the same essays</td>
+<td align="right">.2805</td>
+<td align="right">.3659 with original grades</td>
 </tr>
 </tbody></table>
-<p><span id="scale-linking-results"></span></p>
-<h2>Scale linking results</h2>
-<p>No linked arm in Rounds 7–10 established an improvement over the best applicable decision reference, and none is adopted. Round 12 later improved the embedding scorer on per-step linked grades, but it still does not beat the same scorer on native grades. Round 13 ends without a defensible adoption. No linked scorer beat the applicable native control.</p>
+<p>In the last row, the earlier conversion lowered error without changing the count of errors of two or more grade steps. A later test using converted grades lowered error against its original-grade control, but not against the established scorer. More comparisons left the tested English 1 scorer unchanged and increased English 2 error when the grade cutoffs were not changed.</p>
+<p>The table asks whether a range of donor grades beats one converted grade, while the first figure compares the same range with original grades. In English 1, the range has lower error in the first comparison and higher error in the second.</p>
+<p>The first figure shows limited sharing helping English 1, lower-grade targeting helping English 2, donor grade ranges hurting both courses, and the revised conversion improving on the earlier conversion.</p>
+<p><img src="/evidence/rounds/fig-matched-grade-error.svg" alt="Seven paired rows compare mean grade error. Limited sharing has lower error than its matched comparison in English 1 and higher error in English 2. A range of donor grades has higher error in both courses, especially English 2. Targeted lower grades in English 2 have lower error than their comparison. The revised scale conversion has lower error than the conversion before the refit in both courses."></p>
+<p><em>Solid circles mark the changed method. Open circles mark the matched comparison, and each line joins one pair. In the first five rows, the comparison uses original grades in the receiving course. In the final two rows, it uses the earlier conversion.</em></p>
+<p>In the second figure, look for all three English 2 points left of zero, with only the earlier conversion interval lying fully below zero.</p>
+<p><img src="/evidence/rounds/fig-grade-error-differences.svg" alt="Three English 2 comparisons are shown. The Write &amp; Improve point lies below zero, and its interval crosses zero. The Round 13 converted-grade comparison also has lower error than original grades, with an interval ending at zero. The earlier conversion check has lower error than original grades, and its whole interval lies below zero."></p>
+<p><em>Points mark differences from the corresponding control. Bars mark intervals, and negative values mean lower error. The first row uses training on ELLIPSE alone as its control. The other two rows compare converted grades with original grades.</em></p>
+<p>Human judges have linked writing scales and test years. Model work has calibrated scores within one rubric and linked screening waves that used the same rubric traits. Published work has not linked collections with different scales and rubrics through a model judge.</p>
 <table>
 <thead>
 <tr>
-<th>Linking or scaling arm</th>
-<th>Result against the native or decision control</th>
+<th>Published comparison</th>
+<th>Reported result</th>
 </tr>
 </thead>
 <tbody><tr>
-<td>R7 shared draws and exemplar curation</td>
-<td>No shared-vs-independent median difference at tested doses; routed E2 .317 / 56 / 0 and top-quartile gate E2 .305 / 57 / 0, each behind its matched native posterior and not repairing C.</td>
+<td><a href="https://doi.org/10.2139/ssrn.7549240">ELLIPSE within-collection rubric calibration with comparative judgment</a></td>
+<td>Quadratic weighted kappa .552 for comparative judgment versus .526 for direct scoring, using the same 20 human-scored references</td>
 </tr>
 <tr>
-<td>R7 vertical CJ references</td>
-<td>Full affine E1 .292 / 47 / 1 and E2 .439 / 50 / 4, each behind own full native; limited-budget variants do not beat course decision references.</td>
+<td><a href="https://ssrn.com/abstract=7681477">ELLIPSE adaptive pairing for comparative judgment</a></td>
+<td>Pearson correlation roughly .63–.65 across the reported 16-comparisons-per-essay and dense conditions</td>
 </tr>
 <tr>
-<td>R7 link shape</td>
-<td>E1 .292 / 47 / 1 all shapes; E2 direct/hinge .439 / 50 / 4 and chain .427 / 51 / 4 vs native .415 / 51 / 3.</td>
-</tr>
-<tr>
-<td>R7 flexible sharing</td>
-<td>Flexible low-dose E1 .338 / 44 / 1 vs native .369 / 43 / 2 and E2 .439 / 48 / 2 vs .427 / 49 / 2; rigid full weight harms both.</td>
-</tr>
-<tr>
-<td>R7 joint geometry</td>
-<td>Plain E1 .338 / 45 / 2 and E2 .463 / 49 / 5; regularized worse; inside fusion grade-identical to matched native; E2 plain exemplar .317 / 56 / 0 behind matched native .293 / 58 / 0.</td>
-</tr>
-<tr>
-<td>R7 soft donor labels</td>
-<td>E1 shared quarter .523 / 35 / 4 vs point .985 / 19 / 16 and native .369 / 43 / 2; E2 shared .780 / 30 / 10 vs native .427 / 49 / 2; shared equals independent at low dose.</td>
-</tr>
-<tr>
-<td>R7 mechanism transfer</td>
-<td>No arm beats fitted fusion overall; routed E2 .415 / 50 / 2 vs own native .427 / 49 / 2; PERSUADE-middle effect unproven at n≈3 per fold.</td>
-</tr>
-<tr>
-<td>R7 donor influence</td>
-<td>Full-dose augmentation harms; top-8 beats matched random without beating native; gated E1 B/A keeps native grades without beating saved CJ.</td>
-</tr>
-<tr>
-<td>R7 boundary experts</td>
-<td>Linked arms do not beat native specialists; E2 E/D .305 / 58 / 1 equals native specialist; post-hoc native-only lower union E2 .293 / 59 / 1 is a native result for confirmation.</td>
-</tr>
-<tr>
-<td>R7 scorer recalibration and fusion crossings</td>
-<td>E1 ≥9 refit .308 / 46 / 1 and frozen-map .262 / 49 / 1 tie archived aggregate without clear gain over matched native; E2 donor cells worse than own native .366 / 54 / 2; fit ≥9 helps E1 embedding vs matched random but ties native.</td>
-</tr>
-<tr>
-<td>R7 pair regularizer, census and learning curves</td>
-<td>M3 targeted arms lose to matched native; census counts are holdings not link-ready donors; focal E1 ≥8 full dose .292 ties shift-only with interval spanning zero.</td>
-</tr>
-<tr>
-<td>R8 corpus-size native-score mixes</td>
-<td>No dependable cut gain on accepted features; E2 boosting plus Write &amp; Improve −.085 [−.182,+.014], interval includes no effect; lean E1 gains did not replicate.</td>
-</tr>
-<tr>
-<td>R8 grade-step links</td>
-<td>Held-list comparison gains do not establish grade gain; ordered .380 vs declared-range .648 with 626/632 held endpoints recurring in training.</td>
-</tr>
-<tr>
-<td>R8 actual fusion swaps</td>
-<td>Checked swaps: English 2 zero grade changes; English 1 ≤5 changes (5 in whole-hybrid WI+ICLE, 0–3 otherwise); no donor head replaces an incumbent.</td>
-</tr>
-<tr>
-<td>R9 link refit and low-rung audit</td>
-<td>Held ordered loss .37965→.37845; five low Write &amp; Improve rungs estimable but not separated; below-B2 replacement does not recover native advantage.</td>
-</tr>
-<tr>
-<td>R9 standalone linked versus native labels</td>
-<td>Hybrid same-row labels worse than native rows in both courses; curated bins within random envelope; transport is a separate receiver-native outcome.</td>
-</tr>
-<tr>
-<td>R9 actual fusion swaps</td>
-<td>E1 native best .246 / 49 / 0 and linked best .277 / 48 / 1 are grid minima with intervals spanning zero; E2 native HGB 2,000-WI .317 / 57 / 1 is the point candidate for confirmation.</td>
-</tr>
-<tr>
-<td>R9 geometry, uncertainty and decisions</td>
-<td>E1 opposite-course .277 / 48 / 1 equals hybrid ELLIPSE-only on that cell; joint full-WI exemplar does not beat matched ELLIPSE; integration and penalty rule give no consistent gain.</td>
-</tr>
-<tr>
-<td>R10 actual fusion and representation</td>
-<td>B equal-mass dual E1 .308 / 45 / 0 and E2 .293 / 60 / 2; R2 ICLE-rank E2 .280 / 60 / 1; SVD E1 .308 / 47 / 2 and E2 .329 / 57 / 2.</td>
-</tr>
-<tr>
-<td>R10 finalized joint geometry</td>
-<td>Plain grade no-op E1/E2 (dMAE 0.0 both); embreg E1 +.154 (0.569→0.723, worse) and E2 −.037 (0.585→0.549, no clear change); only 448 embreg-coverable new pairs (1,064 incompatible, detached-component phenomena, not measured links).</td>
-</tr>
-<tr>
-<td>R10 joint-geometry readout</td>
-<td>Archive plain variants grade-identical (all Δ 0.0); all primary regularized increments have intervals including zero; secondary E1 plain/ELL exemplar −.015 [−.048,0] and reg/ELL triple +.092 [.016,.171].</td>
-</tr>
-<tr>
-<td>R10 standalone and curation lanes</td>
-<td>No dependable donor gain on primary readouts.</td>
-</tr>
-<tr>
-<td>Round 12 link refit</td>
-<td>The low Write &amp; Improve steps separated: A1+ to A2 0 to .447 logits, B1 to B1+ .075 to .905. The embedding scorer on per-step linked grades improved from .538 to .508 in English 1 and from .598 to .476 in English 2, but still did not beat the same scorer on native grades.</td>
-</tr>
-<tr>
-<td>Round 13 linked-target rows</td>
-<td>The latest English 1 linked-target triple was .2615/48/0, with alpha Δ+.0154 [−.0333,+.0667]; the native-target weight row .2462/49/0 tied alpha with zero weight-only grade effect. The English 2 linked-target HGB triple was .3415/56/2, with alpha Δ+.0488 [−.0235,+.1236] and native Δ−.0610 [−.1282,0].</td>
-</tr>
-<tr>
-<td>Round 14 fitted-map check</td>
-<td>The omitted W1 zero essay residual control scored .2805/61/2 and beat the same-row native-target control .3659/54/2 by −.0854 [−.1795,−.0111] on reused families, but the report states that this did not yield a safe alpha replacement.</td>
-</tr>
-<tr>
-<td>Round 14 W1-to-W2 transition</td>
-<td>On complete recipes the linked English 1 value stayed .2615 and the preselected English 2 frozen cuts worsened from .3293 to .3780. The W1 link effect does not survive the next vintage.</td>
+<td><a href="https://doi.org/10.35542/osf.io/4k9r8_v2">School-writing screening with model-scaled comparisons</a></td>
+<td>Correlation .67 for Gemma 4 31B</td>
 </tr>
 </tbody></table>
-<p><em>Note.</em> Three numbers separated by slashes are MAE / exact agreements / errors of two or more steps, on the 65 English 1 (E1) and 82 English 2 (E2) held essays unless the cell says otherwise.</p>
+<p><span id="choosing-donor-essays-by-assignment-fit"></span></p>
+<h2>Choosing donor essays by assignment fit</h2>
+<p>Two independent labelers rated assignment fit before donor essays were used.
+Each used the writing prompt, typical lengths, and up to three sample essays spanning lower, middle and upper performance.
+They judged what the assignment asked for and the writing it elicited against course examples, without seeing donor origin, grades, or the other labeler&#39;s ratings.
+Genre and task mode, topic level, length, structure, and thinking and language demand were scored 0–2 against each course.
+The five scores yielded 0–10 per course and labeler, and the two labelers&#39; totals were averaged.
+Each assignment was also classified as English 1 type, English 2 type, or other.</p>
+<p>The labelers chose the same type for 103 of 110 assignments.
+Their total fit ratings were within one point for 101 of 110 assignments in English 2 and 91 of 110 in English 1.</p>
+<p>Round 4 and Round 7 use matched random controls, while Round 17 uses a low-fit control.
+In Round 17, donor share is the fraction of eight same-course comparisons replaced with donor comparisons.
+Table differences are fit-selected minus random in Round 7 and high-fit minus low-fit in Round 17.</p>
+<table>
+<thead>
+<tr>
+<th>Run/course</th>
+<th align="right">Donor share</th>
+<th align="right">Fit-selected error</th>
+<th align="right">Random or low-fit error</th>
+<th align="right">No-donor error</th>
+<th align="right">Difference [interval]</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Round 4, English 1 (fit ≥7, upper references)</td>
+<td align="right">4/12</td>
+<td align="right">.636</td>
+<td align="right">.523</td>
+<td align="right">.364</td>
+<td align="right">—</td>
+</tr>
+<tr>
+<td>Round 4, English 2 (fit ≥9, upper references)</td>
+<td align="right">~1%</td>
+<td align="right">.415</td>
+<td align="right">.414</td>
+<td align="right">.415</td>
+<td align="right">—</td>
+</tr>
+<tr>
+<td>Round 4, English 2 (fit ≥8, upper references)</td>
+<td align="right">~1%</td>
+<td align="right">.402</td>
+<td align="right">.414</td>
+<td align="right">.415</td>
+<td align="right">—</td>
+</tr>
+<tr>
+<td>Round 7, English 1 (fit ≥9, text representation)</td>
+<td align="right">—</td>
+<td align="right">.369</td>
+<td align="right">.468</td>
+<td align="right">.369</td>
+<td align="right">−.098 [−.169, −.036]</td>
+</tr>
+<tr>
+<td>Round 7, English 2 (fit ≥9, text representation)</td>
+<td align="right">—</td>
+<td align="right">.634</td>
+<td align="right">.545</td>
+<td align="right">.427</td>
+<td align="right">—</td>
+</tr>
+<tr>
+<td>Round 17, English 1 (fit ≥8 vs ≤5)</td>
+<td align="right">12.5%</td>
+<td align="right">.673</td>
+<td align="right">.653</td>
+<td align="right">.612</td>
+<td align="right">+.020 [−.087, +.118]</td>
+</tr>
+<tr>
+<td>Round 17, English 1 (same thresholds)</td>
+<td align="right">25%</td>
+<td align="right">.660</td>
+<td align="right">.723</td>
+<td align="right">.638</td>
+<td align="right">−.064 [−.282, +.146]</td>
+</tr>
+</tbody></table>
+<p>In ELLIPSE training, 175 essays at fit ≥9 or 252 at fit ≥8, both against English 2, were added to 3,170 essays, and error fell among highest-scoring essays.
+Fit-selected donors gave no advantage over the same number randomly selected there, and a matched random draw reproduced the fit ≥8 improvement in English 2 Round 4.
+English 1 fit selection gave lower error than random in Round 7 and tied no donors, while the high–low contrast reversed direction at the larger Round 17 donor share.</p>
 <p><span id="placement-of-upper-persuade-and-write-improve-essays"></span></p>
 <h2>Placement of upper PERSUADE and Write &amp; Improve essays</h2>
 <p>A scout run on 5 December 2026, before the rounds reported above, tested whether the model judge places upper PERSUADE and Write &amp; Improve essays above the top ELLIPSE reference. It took 12 essays per level, 84 in all, and the judge decided 1,176 pairs once each, with 5 ties.</p>
